@@ -1,0 +1,1 @@
+obsidian://open?vault=Obsidian&file=obsidian%2FAllgemein%2FVisual_Studio_Tips_Tricks.canvas 

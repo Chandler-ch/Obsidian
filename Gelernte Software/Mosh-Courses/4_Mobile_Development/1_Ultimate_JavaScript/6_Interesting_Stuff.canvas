@@ -1,0 +1,8 @@
+{
+	"nodes":[
+		{"id":"e0425a2dde670846","type":"text","text":"https://members.codewithmosh.com/courses/javascript-basics-for-beginners-1/lectures/5142767","x":-389,"y":-204,"width":779,"height":51,"color":"6"},
+		{"id":"9658ab1ecdd0780e","type":"text","text":"# 1- Function Declaration vs Expressions (3:18)\n#JavaScript \nVariablen können Funktionen in sich drin haben.","x":-389,"y":-153,"width":779,"height":357,"color":"2"},
+		{"id":"481465c0d540a41b","type":"file","file":"Gelernte Software/Mosh-Courses/4_Mobile_Development/1_Ultimate_JavaScript/Bilder/Pasted image 20250428091743.png","x":-399,"y":204,"width":789,"height":444}
+	],
+	"edges":[]
+}

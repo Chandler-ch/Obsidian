@@ -1,0 +1,8 @@
+{
+	"nodes":[
+		{"id":"6c8feb6cd669c35f","type":"text","text":"## Struktur\nCREATE (erstellen) - Database, schema, table, view\nDROP (löschen) - Database, Table, View\nALTER (ändern) - Struktur ändern\nSHOW (zeigen) - Links in phpmyadmin zeigt es mit SHOW im Hintergrund diese Datenbanken an.","x":-695,"y":-101,"width":455,"height":201,"color":"1"},
+		{"id":"1524da3517760855","type":"text","text":"Man kann es sich so vorstellen als würde man ein Haus bauen. Das **DDL** ist in dem Fall die Struktur (Tabelle, Beziehungen) und das **DML** ist die Einrichtung (Daten)","x":-140,"y":-188,"width":286,"height":174,"color":"1"},
+		{"id":"53781e18d388784e","x":240,"y":-90,"width":293,"height":180,"color":"1","type":"text","text":"## Data\nSELECT (anzeigen)\nUPDATE (erstellen)\nINSERT INTO (into Table)\nDELETE (delete halt bruh)"}
+	],
+	"edges":[]
+}

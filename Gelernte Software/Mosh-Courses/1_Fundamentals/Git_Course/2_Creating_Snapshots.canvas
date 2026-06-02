@@ -1,0 +1,22 @@
+{
+	"nodes":[
+		{"id":"7cc358fe8b8b243e","type":"text","text":"https://members.codewithmosh.com/courses/the-ultimate-git-course-1/lectures/24393749","x":-415,"y":-321,"width":831,"height":51,"color":"6"},
+		{"id":"f7a68474c691e08f","type":"text","text":"# 2- Initialising a Repository (2:32)\nWir machen quasi einen neuen Ordner, gehen dort rein und initialisieren ein völlig neues Git Repository, ohne äussere Einwirkungen.\nGanz interessant wie es so in diesem Ordner aussieht. ","x":-416,"y":-270,"width":831,"height":390,"color":"2"},
+		{"id":"411828faa1ade111","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Git_Course/Bilder/Pasted image 20250819111615.png","x":-416,"y":120,"width":831,"height":467},
+		{"id":"16d0c558ece9d65a","type":"text","text":"https://members.codewithmosh.com/courses/the-ultimate-git-course-1/lectures/24393738","x":561,"y":-321,"width":831,"height":51,"color":"6"},
+		{"id":"9de8d36d7987f7fa","type":"text","text":"# 3- Git Workflow (4:35)\nEin Commit ist quasi wie ein Snapshot vom Projekt.\n\nDie Staging Area ist hierbei quasi wie so der Zwischenstand \"was wollen wir in den Snapshot mit rein nehmen. Proposing State.\"\n\nAm besten Staged man alles, dann reviewed man alles nochmals und dann macht man einen Commit.\n\nJeder Commit sollte in der Message erklären, wie gerade der State von dem gepushten Code seie.\n\n### Staging verschwindet nicht nach dem Commit\nEs ist quasi immer das aktuelle, was vor dem Snapshot passiert.\n\n---\nJeder Commit hat eine eigene ID, Message, den Namen des Authors und das Datum/die Zeit des Committes und natürlich den kompletten Snapshot des Projektes.\nWährend dem Commit wird dann erst das ganze Projekt compressed und duplizierte Changes werden nicht gestored.\n\n---\nAnsonsten sehr gute Beispiele im Video. Gutes Real World Beispiel.\n","x":560,"y":-270,"width":831,"height":390,"color":"2"},
+		{"id":"665a8e340f576dea","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Git_Course/Bilder/Pasted image 20250819113015.png","x":561,"y":120,"width":830,"height":467},
+		{"id":"1878162f664adb7e","type":"text","text":"https://members.codewithmosh.com/courses/the-ultimate-git-course-1/lectures/24393736","x":1521,"y":-321,"width":831,"height":51,"color":"6"},
+		{"id":"0189d01f8ed6c227","type":"text","text":"# 4- Staging Files (3:37)\nEs geht quasi darum wie man in der Commandline etwas Staged. Und das die ganze Lektion lang.","x":1520,"y":-270,"width":831,"height":390,"color":"2"},
+		{"id":"c02304acb97e3320","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Git_Course/Bilder/Pasted image 20250819114232.png","x":1520,"y":120,"width":831,"height":467},
+		{"id":"73016a0069169f3b","type":"text","text":"https://members.codewithmosh.com/courses/the-ultimate-git-course-1/lectures/24393746","x":2461,"y":-321,"width":831,"height":51,"color":"6"},
+		{"id":"3028a6c74d00ea88","x":2460,"y":120,"width":831,"height":467,"type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Git_Course/Bilder/Pasted image 20250819114555.png"},
+		{"id":"ee71da3ccef956bf","type":"text","text":"# 5- Committing Changes (2:13)\nWir schauen uns an wie wir etwas committen mithilfe von diesem langem Description File. Was bei mir nie funktioniert hat. Ich denke man muss den Editor unbedingt hinzugefügt haben, denn bei Mosh hat es in VSC geöffnet.","x":2460,"y":-270,"width":831,"height":390,"color":"2"},
+		{"id":"a1a630b61f9ff1d3","type":"text","text":"https://members.codewithmosh.com/courses/the-ultimate-git-course-1/lectures/24393752","x":-416,"y":680,"width":831,"height":51,"color":"6"},
+		{"id":"6f71477fb2656c64","type":"text","text":"# 6- Committing Best Practices (1:59)\nCommitten ist wie Savepoints - Bonfires!\n\nAber es sollten genug sein, Bugfix und Type sind zwei verschiedene Commits!\n\n","x":-417,"y":731,"width":831,"height":390,"color":"2"},
+		{"id":"fc46d5fd74e8cf52","x":-417,"y":1121,"width":831,"height":467,"type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Git_Course/Bilder/Pasted image 20250819161125.png"},
+		{"id":"3fc864cd99306775","type":"text","text":"https://members.codewithmosh.com/courses/the-ultimate-git-course-1/lectures/24393750","x":560,"y":680,"width":831,"height":51,"color":"6"},
+		{"id":"67e5c45528e892eb","type":"text","text":"# 7- Skipping the Staging Area (1:24)\n","x":559,"y":731,"width":831,"height":390,"color":"2"}
+	],
+	"edges":[]
+}

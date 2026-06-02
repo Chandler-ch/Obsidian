@@ -1,0 +1,31 @@
+{
+	"nodes":[
+		{"id":"f08b9a3a7b356797","type":"text","text":"https://members.codewithmosh.com/courses/javascript-basics-for-beginners-1/lectures/5087894","x":-389,"y":-204,"width":779,"height":51,"color":"6"},
+		{"id":"62205153b0e18c01","type":"text","text":"# 1- Variables (5:36)\n#JavaScript \nEs werden nochmals Variablen erklärt.\nWir machen dies mit let und machen dann ein Console.log darauf.\n\nManche Namen kann man nicht benutzen weil sie wie if oder else schon reserviert sind im Programm.\n\nIn JavaScript benutzt man auch camelCase.\n\nHier sind noch einige Rules die man befolgen sollte:\n","x":-389,"y":-153,"width":779,"height":357,"color":"2"},
+		{"id":"a869e3a749253174","type":"file","file":"Gelernte Software/Mosh-Courses/4_Mobile_Development/1_Ultimate_JavaScript/Bilder/2_1.png","x":-389,"y":204,"width":779,"height":438},
+		{"id":"df629a34dd121ce6","type":"text","text":"https://members.codewithmosh.com/courses/javascript-basics-for-beginners-1/lectures/5087895","x":500,"y":-204,"width":779,"height":51,"color":"6"},
+		{"id":"4910a67a35e554a0","type":"text","text":"# 2- Constants (1:44)\n#JavaScript \nKonstanten werden anders in der Memory abgespeichert und können nicht geändert werden.","x":500,"y":-153,"width":779,"height":357,"color":"2"},
+		{"id":"35a5e6042bb9d3dc","type":"file","file":"Gelernte Software/Mosh-Courses/4_Mobile_Development/1_Ultimate_JavaScript/Bilder/2_2.png","x":500,"y":204,"width":779,"height":437},
+		{"id":"4cf4bf22c8588aec","type":"text","text":"https://members.codewithmosh.com/courses/javascript-basics-for-beginners-1/lectures/5087909","x":1400,"y":-204,"width":779,"height":51,"color":"6"},
+		{"id":"403f3d529bd55141","type":"text","text":"# 3- Primitive Types (3:10)\n#JavaScript \nWir schauen uns die Primitiven Typen in JavaScript an.","x":1400,"y":-153,"width":779,"height":357,"color":"2"},
+		{"id":"2d87a95199e6fb62","type":"file","file":"Gelernte Software/Mosh-Courses/4_Mobile_Development/1_Ultimate_JavaScript/Bilder/2_3.png","x":1400,"y":204,"width":777,"height":437},
+		{"id":"dee0dab2254b034b","type":"file","file":"Gelernte Software/Mosh-Courses/4_Mobile_Development/1_Ultimate_JavaScript/Bilder/2_3_1.png","x":1400,"y":641,"width":781,"height":439},
+		{"id":"0d9bf56f9e48782d","type":"text","text":"https://members.codewithmosh.com/courses/javascript-basics-for-beginners-1/lectures/5087908","x":2320,"y":-204,"width":779,"height":51,"color":"6"},
+		{"id":"4c5ace64897be639","type":"text","text":"# 4- Dynamic Typing (3:17)\n#JavaScript \nJavaScript ist Dynamisch.\nDas bedeutet, die Variablentypen können ändern.\n\nEs gibt auch nur Numbers, keine Floats oder Doubles.","x":2320,"y":-153,"width":779,"height":357,"color":"2"},
+		{"id":"06a027f734f8ddc6","type":"file","file":"Gelernte Software/Mosh-Courses/4_Mobile_Development/1_Ultimate_JavaScript/Bilder/2_4.png","x":2320,"y":204,"width":779,"height":404},
+		{"id":"9f672a7e40996ef4","type":"file","file":"Gelernte Software/Mosh-Courses/4_Mobile_Development/1_Ultimate_JavaScript/Bilder/2_4_1.png","x":3099,"y":-158,"width":400,"height":367},
+		{"id":"f323dac69aec9663","type":"text","text":"https://members.codewithmosh.com/courses/javascript-basics-for-beginners-1/lectures/5087912","x":-389,"y":720,"width":779,"height":51,"color":"6"},
+		{"id":"d1c6398cad7af28e","type":"text","text":"# 5- Objects (5:14)\n#JavaScript \nCurly Braces sind Objects Literal. \n\nEs wird gezeigt wie wir mit Objekten umgehen.\n\nMan kann auch mit Braces auf Objekte zugreifen.","x":-389,"y":771,"width":779,"height":357,"color":"2"},
+		{"id":"6bae1a328aadb4cd","type":"file","file":"Gelernte Software/Mosh-Courses/4_Mobile_Development/1_Ultimate_JavaScript/Bilder/2_5.png","x":-389,"y":1128,"width":779,"height":438},
+		{"id":"db5ceaf3f0548190","type":"text","text":"https://members.codewithmosh.com/courses/javascript-basics-for-beginners-1/lectures/5087911","x":500,"y":720,"width":779,"height":51,"color":"6"},
+		{"id":"ab388fc271506b6c","type":"text","text":"# 6- Arrays (4:18)\n#JavaScript \nEs wird gezeigt wie Arrays funktionieren.\n\nDie Länge sowie die Objekte in Arrays sind ebenfalls Dynamisch, heisst sie können jederzeit wechseln.\n\nArrays ist ein Object Type.","x":500,"y":771,"width":779,"height":357,"color":"2"},
+		{"id":"7823ba9b49b78100","type":"file","file":"Gelernte Software/Mosh-Courses/4_Mobile_Development/1_Ultimate_JavaScript/Bilder/2_6.png","x":500,"y":1128,"width":779,"height":438},
+		{"id":"7be856be68963bae","type":"text","text":"https://members.codewithmosh.com/courses/javascript-basics-for-beginners-1/lectures/5087910","x":1398,"y":810,"width":779,"height":51,"color":"6"},
+		{"id":"24836eb997689f6d","type":"text","text":"# 7- Functions (4:39)\n#JavaScript \nMit Funktionen kann man Code speichern und wieder aufrufen lassen. Sogar mehrmals bei Bedarf.","x":1398,"y":861,"width":779,"height":357,"color":"2"},
+		{"id":"760a03672166bc28","type":"file","file":"Gelernte Software/Mosh-Courses/4_Mobile_Development/1_Ultimate_JavaScript/Bilder/2_7.png","x":1400,"y":1218,"width":777,"height":404},
+		{"id":"efa938b6205c8180","type":"text","text":"https://members.codewithmosh.com/courses/javascript-basics-for-beginners-1/lectures/5087913","x":2320,"y":669,"width":779,"height":51,"color":"6"},
+		{"id":"73dd2385e6662dc6","type":"text","text":"# 8- Types of Functions (3:16)\n#JavaScript \nFunktionen in Funktionen\n\nDiese machen immer meist eine der beiden Sachen unten (comment)","x":2320,"y":720,"width":779,"height":357,"color":"2"},
+		{"id":"885b56a1f065c9fb","type":"file","file":"Gelernte Software/Mosh-Courses/4_Mobile_Development/1_Ultimate_JavaScript/Bilder/2_8.png","x":2320,"y":1080,"width":778,"height":438}
+	],
+	"edges":[]
+}

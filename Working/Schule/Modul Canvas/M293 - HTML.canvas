@@ -1,0 +1,21 @@
+{
+	"nodes":[
+		{"id":"2a3d248c3b0f0756","type":"text","text":"# D1","x":-840,"y":-360,"width":940,"height":540,"color":"1"},
+		{"id":"28eda7b8c4a8b6f9","type":"file","file":"Working/Schule/Module/Modul 293 - HTML/Coding/D1/D1_Top5.html.md","x":-800,"y":-260,"width":400,"height":400},
+		{"id":"1fcfb6aeda939275","type":"file","file":"Working/Schule/Module/Modul 293 - HTML/Coding/D1/D1_Box.html.md","x":-340,"y":-260,"width":400,"height":400},
+		{"id":"d37b2fef967b2533","type":"text","text":"# D2","x":-840,"y":220,"width":940,"height":940,"color":"2"},
+		{"id":"d96d328ba4912779","type":"file","file":"Working/Schule/Module/Modul 293 - HTML/Coding/D2/ModePage.html.md","x":-340,"y":260,"width":400,"height":400},
+		{"id":"75f9a03e1e586b2e","type":"text","text":"# H1\n","x":-1580,"y":-360,"width":703,"height":540,"color":"4"},
+		{"id":"c65fc91385d498c9","type":"file","file":"Working/Schule/Module/Modul 293 - HTML/Coding/H1/Butterbrot.html.md","x":-1528,"y":-260,"width":600,"height":400},
+		{"id":"f089173c04b514a6","type":"file","file":"Working/Schule/Module/Modul 293 - HTML/Coding/D2/Grid.html.md","x":-360,"y":720,"width":440,"height":400},
+		{"id":"7da6dd2349061c3e","type":"text","text":"# H2\n","x":-2200,"y":205,"width":1323,"height":835,"color":"4"},
+		{"id":"95d1183119161f81","type":"file","file":"Working/Schule/Module/Modul 293 - HTML/Coding/H2/BlogTitle.html.md","x":-1349,"y":260,"width":422,"height":735},
+		{"id":"208eca2758bc238b","type":"file","file":"Working/Schule/Module/Modul 293 - HTML/Coding/H2/Blog.html.md","x":-2100,"y":260,"width":720,"height":735},
+		{"id":"244e9652d9c31a52","type":"text","text":"# H3","x":-2200,"y":1120,"width":1321,"height":2840,"color":"4"},
+		{"id":"1490cb4557407910","type":"file","file":"Working/Schule/Module/Modul 293 - HTML/Coding/Sherlock Webseite/Main.md","x":-2140,"y":1240,"width":602,"height":2120},
+		{"id":"26594e88599e97e1","x":-1480,"y":1200,"width":553,"height":1760,"type":"file","file":"Working/Schule/Module/Modul 293 - HTML/Coding/Sherlock Webseite/Titelseite.html.md"},
+		{"id":"03190d4c763a1442","x":-1480,"y":3040,"width":553,"height":880,"type":"file","file":"Working/Schule/Module/Modul 293 - HTML/Coding/Sherlock Webseite/BlogHeirat.html.md"},
+		{"id":"b89a43f7ef465dbe","type":"file","file":"Working/Schule/Module/Modul 293 - HTML/Coding/D2/Tesla.html.md","x":-800,"y":320,"width":400,"height":800}
+	],
+	"edges":[]
+}

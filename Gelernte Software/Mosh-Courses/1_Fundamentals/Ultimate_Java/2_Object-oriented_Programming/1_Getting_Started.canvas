@@ -1,0 +1,14 @@
+{
+	"nodes":[
+		{"id":"8899a8a99fe28672","type":"text","text":"# 2- Programming Paradigms (3:40)","x":-381,"y":-140,"width":762,"height":83,"color":"1"},
+		{"id":"fd40e74930f4e66e","type":"text","text":"Das ganze sind Überbegriffe zu Wegen und Styles um Code zu schreiben. \n\nFunctional und Object Oriented wird nochmals erklärt, dass man alles verwenden sollte und sich nicht auf etwas fixieren soll. Alles kommt auf das Budged und das Problem an.","x":-359,"y":-57,"width":318,"height":300,"color":"2"},
+		{"id":"46066f110f7cd6da","type":"text","text":"https://members.codewithmosh.com/courses/ultimate-java-part-2-1/lectures/10953791","x":89,"y":-243,"width":292,"height":103,"color":"6"},
+		{"id":"b5483ca8337e8a16","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Ultimate_Java/2_Object-oriented_Programming/Bilder/Pasted image 20240919130902.png","x":-19,"y":-57,"width":399,"height":225},
+		{"id":"ff5c390ac8dd9686","type":"text","text":"# 3- Benefits of Object-oriented Programming (2:12)","x":-381,"y":383,"width":762,"height":83,"color":"1"},
+		{"id":"6d468f37ddf5d233","type":"text","text":"Das ganze kann man super mit einem Auto vergleichen quasi. Jedes Bauteil ist super wichtig und hat seinen eigenen Platz und am Ende spielt alles zusammen für den Motor.","x":-359,"y":466,"width":318,"height":300,"color":"2"},
+		{"id":"8bfda5eeac810d54","type":"text","text":"https://members.codewithmosh.com/courses/ultimate-java-part-2-1/lectures/10953790","x":89,"y":280,"width":292,"height":103,"color":"6"},
+		{"id":"3a70c8fe5b4f5ef5","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Ultimate_Java/2_Object-oriented_Programming/Bilder/Pasted image 20240919131717.png","x":-19,"y":466,"width":399,"height":225},
+		{"id":"7892bcca8a495e85","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Ultimate_Java/2_Object-oriented_Programming/Bilder/Pasted image 20240919131543.png","x":140,"y":529,"width":220,"height":124}
+	],
+	"edges":[]
+}

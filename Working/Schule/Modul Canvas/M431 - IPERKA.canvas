@@ -1,0 +1,21 @@
+{
+	"nodes":[
+		{"id":"ebb8cfde0c051354","type":"file","file":"Working/Schule/Module/Modul 431 - IPERKA/Projektsdokumentation.pdf","x":-740,"y":-340,"width":560,"height":840},
+		{"id":"b86ed8552303ab5f","type":"file","file":"Working/Schule/Module/Modul 431 - IPERKA/scorched desert.pdf","x":-140,"y":-170,"width":379,"height":270},
+		{"id":"3a0b4f75f15558aa","type":"text","text":"# Wandtafelbilder\n","x":440,"y":-1809,"width":1148,"height":5529,"color":"6"},
+		{"id":"863bac78a98cfb2a","type":"file","file":"Working/Schule/Module/Modul 431 - IPERKA/Bilder/Informieren.jpg","x":574,"y":-1692,"width":880,"height":1173},
+		{"id":"e1b6e19a929f8f80","type":"file","file":"Working/Schule/Module/Modul 431 - IPERKA/Bilder/Planung.jpg","x":574,"y":-446,"width":880,"height":1173},
+		{"id":"b986d1cacefbdc22","type":"file","file":"Working/Schule/Module/Modul 431 - IPERKA/Bilder/Entscheiden.jpg","x":574,"y":880,"width":880,"height":1173},
+		{"id":"439bf2b9a48600e1","type":"file","file":"Working/Schule/Module/Modul 431 - IPERKA/Bilder/Dokumentstruktur.jpg","x":-1280,"y":-346,"width":460,"height":613},
+		{"id":"a592c381841879c6","type":"text","text":"# In der Dokumentation steht eigentlich alles sehr gut beschrieben was es zu diesem Modul zu sagen gibt. \nBin ich proud w","x":-69,"y":386,"width":400,"height":254,"color":"5"},
+		{"id":"a876d5e340ee6251","type":"file","file":"Working/Schule/Module/Modul 431 - IPERKA/Bilder/Paarvergleich (Entscheidung).jpg","x":-509,"y":1080,"width":880,"height":660},
+		{"id":"fe4471dda5c62453","type":"file","file":"Working/Schule/Module/Modul 431 - IPERKA/Bilder/Realisieren.jpg","x":574,"y":2200,"width":880,"height":1173},
+		{"id":"118b67a11b72eaf1","type":"file","file":"Working/Schule/Module/Modul 431 - IPERKA/Bilder/Prototyp.png","x":-69,"y":-419,"width":400,"height":158},
+		{"id":"ec50d980ccedd624","type":"file","file":"Working/Schule/Module/Modul 431 - IPERKA/Bilder/Planung, Vorstellung vs Realität.png","x":1680,"y":-195,"width":942,"height":581}
+	],
+	"edges":[
+		{"id":"f74bfef3bc018b27","fromNode":"a592c381841879c6","fromSide":"left","toNode":"ebb8cfde0c051354","toSide":"bottom"},
+		{"id":"f27b2750ad08205f","fromNode":"a592c381841879c6","fromSide":"top","toNode":"b86ed8552303ab5f","toSide":"bottom"},
+		{"id":"3c3f92ce944216bc","fromNode":"a592c381841879c6","fromSide":"right","toNode":"3a0b4f75f15558aa","toSide":"left"}
+	]
+}

@@ -1,0 +1,9 @@
+#Security
+Es gibt verschiedene Möglichkeiten wie Hacker an Passwörter kommen. Manche sind effektiver, manche würden heutzutage nicht mehr so funktionieren, wir schauen heute an wie wir uns anmelden können, obwohl wir das Passwort nicht wissen.
+## Durchlaufen lassen
+Eine verbreitete Methode, an welche ich persönlich auch immer denke, wenn es darum geht Passwörter herauszufinden. Man geht jede Kombination von A-Z durch und sollte man das Passwort nicht finden, versucht man es erneut, diesmal jedoch mit zwei Buchstaben. AA-ZZ. Diese Methode ist jedoch ziemlich ineffizent und schon bei 8 Stellen bräuchte man 6.6 Jahre, wenn in jeder Milisekunde, eine Kombination durchlaufen würde. Und es kommen ja auch noch Sonderzeichen, Gross- kleinschreibung und weitere Symbole dazu.
+## Passwortlisten
+Effizienter hingegen ist es, nur Kombinationen aus den Meistverwendesten Passwörtern zu benutzen. Die Wahrscheinlichkeit ist zu einem gewissen Grad da, dass man einen Treffer landet, jedoch viele Leute wissen wie sie Passwörter zu machen haben und werden sehr wahrscheinlich nicht mit solchen Listen abgedeckt werden. Für alle anderen jedoch kann es vielleicht schon etwas bringen.
+## Zwei Listen
+Meistens jedoch braucht man einerseits eine Email-Adresse und ein Passwort. Hier wird einfach das verschlüsselte Array Prinzip angewandt und wir gehen erst mit der email j.weinrich@rafisa.ch durch jedes Passwort, welches wir haben durch und sobald wir am Ende angekommen sind welchseln wir die email zur nächsten, zum Beispiel jan.weinrich@tbz.edu.ch und wir gehen ein zweites Mal jedes Passwort durch. Das immer so weiter und eines Tages werden wir vielleicht die richtige Kombination herausfinden können.
+**Reflexion:** War ein Spannender Auftrag, gut zu lösen.

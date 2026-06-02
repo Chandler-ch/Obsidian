@@ -1,0 +1,25 @@
+{
+	"nodes":[
+		{"id":"039fb7132a9257c9","type":"file","file":"Working/Schule/Module/Modul 294 - Fronthand/Aufgaben/1.1 HTML CSS Repetition.md","x":-520,"y":-280,"width":400,"height":960},
+		{"id":"4edfcd7fed9a9bdf","type":"file","file":"Working/Schule/Module/Modul 294 - Fronthand/Aufgaben/1.2 Hello World.md","x":-20,"y":-280,"width":400,"height":960},
+		{"id":"085f442ecea1f7fb","type":"file","file":"Working/Schule/Module/Modul 294 - Fronthand/Aufgaben/1.3 Schleifen & Modulo.md","x":500,"y":-280,"width":400,"height":960},
+		{"id":"9ad99028bebdc1f5","type":"file","file":"Working/Schule/Module/Modul 294 - Fronthand/Aufgaben/2.2 DOM Manipulation.md","x":-520,"y":720,"width":400,"height":980},
+		{"id":"3cd40c5a02265049","type":"file","file":"Working/Schule/Module/Modul 294 - Fronthand/Aufgaben/2.4 Memory.md","x":500,"y":720,"width":400,"height":980},
+		{"id":"8d1465c85bcea73c","type":"file","file":"Working/Schule/Module/Modul 294 - Fronthand/Aufgaben/2.3 Dynamische Klassen.md","x":-20,"y":720,"width":400,"height":980},
+		{"id":"aa5dcbfdb56160ac","type":"file","file":"Working/Schule/Module/Modul 294 - Fronthand/Aufgaben/3.4 Accordion.md","x":-520,"y":1760,"width":400,"height":800},
+		{"id":"09a43d1c893c16e8","type":"file","file":"Working/Schule/Module/Modul 294 - Fronthand/Aufgaben/5.1 CSS Transitions.md","x":-20,"y":1760,"width":400,"height":800},
+		{"id":"dccdaebbc03b9a69","type":"file","file":"Working/Schule/Module/Modul 294 - Fronthand/Aufgaben/5.2 Scroll Transition.md","x":500,"y":1760,"width":400,"height":800},
+		{"id":"70ac4a4963039655","type":"file","file":"Working/Schule/Module/Modul 294 - Fronthand/Aufgaben/5.4 Canvas Smile.md","x":-520,"y":2640,"width":400,"height":600},
+		{"id":"6b9876088328b00d","type":"file","file":"Working/Schule/Module/Modul 294 - Fronthand/Aufgaben/5.5 SVG Smile.md","x":-20,"y":2640,"width":400,"height":600},
+		{"id":"5f6d751e32657bda","type":"file","file":"Working/Schule/Module/Modul 294 - Fronthand/Aufgaben/5.6 Lebendes Bild.md","x":500,"y":2640,"width":400,"height":600},
+		{"id":"dc5989778fad4f8d","type":"file","file":"Working/Schule/Module/Modul 294 - Fronthand/Aufgaben/6.1 PLZ zu Ort.md","x":-520,"y":3300,"width":400,"height":900},
+		{"id":"fc88054eec1c6831","type":"file","file":"Working/Schule/Module/Modul 294 - Fronthand/Aufgaben/6.2 Passwortbestätigung.md","x":-20,"y":3300,"width":400,"height":900},
+		{"id":"df3ad65675afd988","type":"file","file":"Working/Schule/Module/Modul 294 - Fronthand/Aufgaben/7.1 Wetter anzeigen.md","x":500,"y":3300,"width":400,"height":900},
+		{"id":"49bd7d8b299db5bd","type":"file","file":"Working/Schule/Module/Modul 294 - Fronthand/Aufgaben/7.2 Kommentare posten.md","x":-520,"y":4260,"width":400,"height":780},
+		{"id":"a29e7743b6e7e492","type":"file","file":"Working/Schule/Module/Modul 294 - Fronthand/Aufgaben/8.1 Browser History.md","x":-20,"y":4260,"width":400,"height":780},
+		{"id":"36424dabe503e2c3","type":"file","file":"Working/Schule/Module/Modul 294 - Fronthand/Aufgaben/8.2 Browser Query.md","x":500,"y":4260,"width":400,"height":780},
+		{"id":"f0773e7f1f49c062","type":"text","text":"# Requests im Netz\n```js\n3.\ndocument.getElementsByClassName('voy-qb-item-capital')[0].getElementsByClassName('voy-wikidata-content')[0].innerText\n4.\ndocument.getElementsByClassName('voy-regionList').length\n5.\ndocument.querySelectorAll('[data-group=\"nature\"] .p-name').forEach(n => console.log(n.innerText))\n6.\ndocument.querySelector('.voy-qb-item-area .voy-wikidata-content').innerText\n```","x":-1360,"y":600,"width":547,"height":360,"color":"5"},
+		{"id":"a174211ee36c856d","type":"file","file":"Working/Schule/Module/Modul 294 - Fronthand/Begleitpräsentation.pdf","x":1080,"y":520,"width":760,"height":460,"color":"5"}
+	],
+	"edges":[]
+}

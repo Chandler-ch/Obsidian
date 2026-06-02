@@ -1,0 +1,14 @@
+{
+	"nodes":[
+		{"id":"8e4feb76a852c7d3","type":"text","text":"https://members.codewithmosh.com/courses/design-patterns-part1-1/lectures/13732393","x":-379,"y":-208,"width":756,"height":51,"color":"6"},
+		{"id":"678e5cb5a5fac0a3","type":"text","text":"# 1- The Problem (1:51)\n#Java\nMemento Pattern\n\nWir haben quasi eine Editor Klasse und in dieser Klasse können wir einfach ganz einfach Content definieren.\nDie Frage ist jetzt einfach, wir wollen ein Undo Feature implementieren, wie machen wir das?\n\nIch denke ich würde eine Variable namens \"Backup\" definieren und dort den Content noch vor dem neuen setzen vom Content hineinschreiben.\nAnsonsten gäbe es die Möglichkeit von einem Stacktable oder einem sonstigen Array. \n\nMan kann auch statt einem String ne Klasse nehmen, welches Werte davor speichert.","x":-379,"y":-157,"width":759,"height":365,"color":"2"},
+		{"id":"b27eea584eeef1ad","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Mastering_Design_Patterns/Part 1/Bilder/3_1.png","x":-379,"y":208,"width":756,"height":425},
+		{"id":"c7f10407fbeff9c7","type":"text","text":"https://members.codewithmosh.com/courses/design-patterns-part1-1/lectures/13732392","x":460,"y":-208,"width":756,"height":51,"color":"6"},
+		{"id":"eea20391f8aa561e","type":"text","text":"# 2- Solution (5:48)\n#Java #Diagramm \nIdee 1: Mehrere Variablen (Listen) machen mit Werten - titleBackup\nIst ziemlich kacke wenn man neben title vllt noch content, tag, name etc. hat. Deswegen brauchen wir etwas anderes.\n\nIdee 2: Wir machen eine zweite Klasse und schreiben dort alles genau gleich wie in der Editor Klasse. Dann haben wir eine prevStates Liste mit allen States die wir haben.\nDas verletzt aber die \"Single Responsibility Principe\", dass jede Klasse nur einen Zweck haben sollte. -> Die Editor Klasse hat 2 Responsibilities. 1. Content providen und 2. Die Backups handlen.\n\nIdee 3: Eine History Klasse, wo wir die States reinschreiben. Und wir machen das auch mit Stacks.","x":460,"y":-157,"width":759,"height":365,"color":"2"},
+		{"id":"62e3adca057fd5ad","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Mastering_Design_Patterns/Part 1/Bilder/3_2.png","x":460,"y":208,"width":756,"height":425},
+		{"id":"cfe5514a5c58225a","type":"text","text":"https://members.codewithmosh.com/courses/design-patterns-part1-1/lectures/13732390","x":1300,"y":-208,"width":756,"height":51,"color":"6"},
+		{"id":"96f5514e301f2e56","type":"text","text":"# 3- Implementation (5:50)\n#Java \nWir setzen das quasi im Code um.\nIst nicht schwer.","x":1300,"y":-157,"width":759,"height":365,"color":"2"},
+		{"id":"711a7eca527c055d","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Mastering_Design_Patterns/Part 1/Bilder/3_3.png","x":1300,"y":208,"width":756,"height":425}
+	],
+	"edges":[]
+}

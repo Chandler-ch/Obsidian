@@ -1,0 +1,28 @@
+{
+	"nodes":[
+		{"id":"f0329a40e3480e8b","type":"text","text":"https://members.codewithmosh.com/courses/data-structures-algorithms-part1-1/lectures/11425306","x":88,"y":-260,"width":292,"height":129,"color":"6"},
+		{"id":"d2da43d8d17ff6f3","type":"text","text":"# 2- What is Big O (1:58)\n #Java \nBig O benutzt man um die Performance von einem Algorithmus zu beschreiben. Um herauszufinden ob dieser Algorithmus scalable ist oder nicht. Basically wie schnell läuft der Code auf dem Computer. Oder so.\n\nZb ein Array kann schnell Sachen zurückgeben aber dafür langsam grösser werden, während eine Link List schnell grösser oder kleiner werden aber dafür langsam Sachen ausgibt.","x":-379,"y":-131,"width":759,"height":365,"color":"2"},
+		{"id":"40f6217820c186c8","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Data_Structures_&_Algorithms/Part 1/Bilder/12.png","x":-379,"y":234,"width":759,"height":427},
+		{"id":"09d5b267facd2d1d","type":"text","text":"https://members.codewithmosh.com/courses/data-structures-algorithms-part1-1/lectures/11425304","x":987,"y":-260,"width":292,"height":129,"color":"6"},
+		{"id":"d239937fef0bf748","type":"text","text":"# 3- O(1) (1:29)\n #Java \nRuntime Complexity bedeutet das. Ein sout für das erste Objekt eines Arrays. Basically es ist genau so wie du es dir vorstellst.","x":520,"y":-131,"width":759,"height":365,"color":"2"},
+		{"id":"406a918245a53de6","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Data_Structures_&_Algorithms/Part 1/Bilder/Pasted image 20250214114219.png","x":520,"y":234,"width":759,"height":427},
+		{"id":"c8693d85c8a368a2","type":"text","text":"https://members.codewithmosh.com/courses/data-structures-algorithms-part1-1/lectures/11425301","x":1867,"y":-260,"width":292,"height":129,"color":"6"},
+		{"id":"a3839040bfafd154","type":"text","text":"# 4- O(n) (3:44)\n #Java \nWir haben einen For Loop. Die Zeitkosten für diesen Algorithmus können wir nicht direkt bestimmen, deswegen haben wir O(n).\n\nBei 2 Loops logischerweise O(2n)\nBei 2 VariableLoops logischerweise O(nm)","x":1400,"y":-131,"width":759,"height":365,"color":"2"},
+		{"id":"18831754f5c7c87e","type":"text","text":"https://members.codewithmosh.com/courses/data-structures-algorithms-part1-1/lectures/11425305","x":2747,"y":-260,"width":292,"height":129,"color":"6"},
+		{"id":"429e029cbe80e273","type":"text","text":"# 5- O(n^2) (2:24)\n #Java \nLogischerweise ein For Loop in einem For Loop tatsächlich.","x":2280,"y":-131,"width":759,"height":365,"color":"2"},
+		{"id":"dbaa428b580a22d2","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Data_Structures_&_Algorithms/Part 1/Bilder/Pasted image 20250214114456.png","x":1400,"y":234,"width":759,"height":427},
+		{"id":"84957aa6e5519642","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Data_Structures_&_Algorithms/Part 1/Bilder/Pasted image 20250214114755.png","x":2280,"y":234,"width":759,"height":427},
+		{"id":"34fe820b7f58f367","type":"text","text":"https://members.codewithmosh.com/courses/data-structures-algorithms-part1-1/lectures/11425303","x":88,"y":720,"width":292,"height":129,"color":"6"},
+		{"id":"5aed024681f03033","type":"text","text":"# 6- O(log n) (2:39)\n #Java \nLogarithmic\n\nBeispiel: Datenbank Index search\nStartest in der Mitte, dann rechts links und dann wieder in der Mitte und wieder links rechts etc.","x":-379,"y":849,"width":759,"height":365,"color":"2"},
+		{"id":"8c07fd5b1d493684","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Data_Structures_&_Algorithms/Part 1/Bilder/Pasted image 20250214114920.png","x":-379,"y":1214,"width":759,"height":427},
+		{"id":"05fcb1f89ea1fc2a","type":"text","text":"https://members.codewithmosh.com/courses/data-structures-algorithms-part1-1/lectures/11425309","x":987,"y":720,"width":292,"height":129,"color":"6"},
+		{"id":"fb8ebc3a4013b3dc","type":"text","text":"# 7- O(2^n) (0:50)\n #Java \nGegenteil vom Logarithmic Growth. Basically er existiert.","x":520,"y":849,"width":759,"height":365,"color":"2"},
+		{"id":"fa6d6f29d7157b97","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Data_Structures_&_Algorithms/Part 1/Bilder/Pasted image 20250214115203.png","x":520,"y":1214,"width":758,"height":429},
+		{"id":"bedb9e4dec4129f9","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Data_Structures_&_Algorithms/Part 1/Bilder/Pasted image 20250214115237.png","x":1400,"y":740,"width":749,"height":420},
+		{"id":"b23bde213674db8f","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Data_Structures_&_Algorithms/Part 1/Bilder/Pasted image 20250214115228.png","x":1400,"y":1214,"width":759,"height":427},
+		{"id":"70927c00b3a397cf","type":"text","text":"https://members.codewithmosh.com/courses/data-structures-algorithms-part1-1/lectures/11425307","x":2747,"y":740,"width":292,"height":129,"color":"6"},
+		{"id":"20a9f3d5d1e55292","type":"text","text":"# 8- Space Complexity (2:32)\n #Java \nQuasi wie viel Space das ganze nehmen wird idk\nAdditional Space der dazukommt. Ah okay, es bedeutet dass wir quasi schauen wieviel noch dazu kommt.","x":2280,"y":869,"width":759,"height":365,"color":"2"},
+		{"id":"24b1731977a10eb6","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Data_Structures_&_Algorithms/Part 1/Bilder/Pasted image 20250214115636.png","x":2280,"y":1234,"width":759,"height":427}
+	],
+	"edges":[]
+}

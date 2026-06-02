@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"61e85db5c8459475","type":"group","x":-660,"y":-260,"width":1060,"height":500,"color":"1","label":"Variables"},
+		{"id":"5aa11197874ea6b3","type":"file","file":"Gelernte Software/Program Languages/CSharp/Basics/ConstantVariables.md","x":-640,"y":-240,"width":480,"height":440},
+		{"id":"b6ca5b6ec1b17c77","type":"file","file":"Gelernte Software/Program Languages/CSharp/Basics/InterfaceReference.md","x":-100,"y":-240,"width":480,"height":440},
+		{"id":"994ffc2c73270a94","x":640,"y":360,"width":560,"height":400,"type":"file","file":"Gelernte Software/Program Languages/CSharp/Basics/Random.md"}
+	],
+	"edges":[]
+}

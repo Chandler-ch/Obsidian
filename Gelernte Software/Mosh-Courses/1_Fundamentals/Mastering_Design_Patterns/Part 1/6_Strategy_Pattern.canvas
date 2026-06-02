@@ -1,0 +1,14 @@
+{
+	"nodes":[
+		{"id":"9d0e3907340bd37f","type":"text","text":"https://members.codewithmosh.com/courses/design-patterns-part1-1/lectures/13732452","x":-379,"y":-208,"width":756,"height":51,"color":"6"},
+		{"id":"cbd93cac720f0bd8","type":"text","text":"# 1- The Problem (4:38)\n#Java \nWir wollen Bilder saven die User uploaden\n\nliterally mit bisschen nachdenken würd man auf alles kommen ugh nimm einfach switch cases oder arrays oder whatever\n\nunser Problem ist literally wieder dasselbe, dass unsere Klasse nicht wartbar ist, zu gross wird und bei jedem neuen filter oder whatever muss man zurückkommen und das ganze anpassen mosh du hu","x":-379,"y":-157,"width":759,"height":365,"color":"2"},
+		{"id":"7090c54fc00d4898","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Mastering_Design_Patterns/Part 1/Bilder/Pasted image 20250424172147.png","x":-379,"y":208,"width":756,"height":426},
+		{"id":"cd93eeee0a96fea8","type":"text","text":"https://members.codewithmosh.com/courses/design-patterns-part1-1/lectures/13732455","x":460,"y":-208,"width":756,"height":51,"color":"6"},
+		{"id":"f721af6af98a8d27","type":"text","text":"# 2- Solution (3:28)\n#Java \nGefühlt wieder das erste wie das State Pattern ich bin so wütend. ","x":460,"y":-157,"width":759,"height":365,"color":"2"},
+		{"id":"601ff31c4b371db2","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Mastering_Design_Patterns/Part 1/Bilder/Pasted image 20250424172424.png","x":460,"y":208,"width":759,"height":427},
+		{"id":"ffeb9e36ffe2c405","type":"text","text":"https://members.codewithmosh.com/courses/design-patterns-part1-1/lectures/13732454","x":1320,"y":-208,"width":756,"height":51,"color":"6"},
+		{"id":"9d7a43a22bfbc32d","type":"text","text":"# 3- Implementation\n#Java \nEr macht das einfach nur noch im Code gut","x":1320,"y":-157,"width":759,"height":365,"color":"2"},
+		{"id":"2436584d97a22b62","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Mastering_Design_Patterns/Part 1/Pasted image 20250424172701.png","x":1320,"y":208,"width":756,"height":197}
+	],
+	"edges":[]
+}

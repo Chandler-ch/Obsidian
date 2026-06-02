@@ -1,0 +1,27 @@
+{
+	"nodes":[
+		{"id":"31ee2aab19e2238e","type":"text","text":"# Theorie","x":-495,"y":-238,"width":1255,"height":4198,"color":"6"},
+		{"id":"535ff72119dad36c","type":"file","file":"Working/Schule/Module/Modul 210 - Cloudanwendungen/Theorie & Recherche/2_Cloud Anbieter - Microsoft Azure.pdf","x":80,"y":-180,"width":480,"height":280},
+		{"id":"0913cf8b2656c88b","type":"file","file":"Working/Schule/Module/Modul 210 - Cloudanwendungen/Theorie & Recherche/Begleitfolien_M210.pdf","x":80,"y":141,"width":500,"height":279},
+		{"id":"463be5923c944407","type":"file","file":"Working/Schule/Module/Modul 210 - Cloudanwendungen/Theorie & Recherche/1_Cloud Computing.md","x":-460,"y":-140,"width":500,"height":3180},
+		{"id":"38e360561e1b58cc","type":"file","file":"Working/Schule/Module/Modul 210 - Cloudanwendungen/Theorie & Recherche/3_Container-Technologie.md","x":80,"y":480,"width":640,"height":640},
+		{"id":"973732ca2ce4d026","type":"file","file":"Working/Schule/Module/Modul 210 - Cloudanwendungen/Theorie & Recherche/4_Redis.md","x":70,"y":1200,"width":660,"height":640},
+		{"id":"518adcd5e1bbde1f","type":"file","file":"Working/Schule/Module/Modul 210 - Cloudanwendungen/Theorie & Recherche/4_Container_Orchestrierung.md","x":70,"y":1920,"width":650,"height":520},
+		{"id":"6c8bc030f697e248","type":"file","file":"Working/Schule/Module/Modul 210 - Cloudanwendungen/Theorie & Recherche/7_Questions.md","x":70,"y":2480,"width":650,"height":400},
+		{"id":"a785dfa191df2b52","type":"file","file":"Working/Schule/Module/Modul 210 - Cloudanwendungen/Theorie & Recherche/Docker Commands.md","x":70,"y":2940,"width":650,"height":300},
+		{"id":"fdd15c5385b69976","type":"text","text":"## Die 12 Faktoren im programmieren\nCodedinge die man machen soll. 12 davon.\nhttps://12factor.net/","x":-395,"y":3084,"width":370,"height":156},
+		{"id":"a42d784150c322ec","type":"file","file":"Working/Schule/Module/Modul 210 - Cloudanwendungen/Theorie & Recherche/Builden & Pushen.md","x":70,"y":3280,"width":650,"height":660},
+		{"id":"ac9895cc25267cd2","type":"text","text":"# Templates","x":780,"y":2520,"width":1260,"height":1440,"color":"1"},
+		{"id":"e8e8b30fb4c45560","type":"file","file":"Working/Schule/Module/Modul 210 - Cloudanwendungen/Templates/webapp.yaml.md","x":1680,"y":2560,"width":300,"height":1380},
+		{"id":"a90da89b140991fa","type":"file","file":"Working/Schule/Module/Modul 210 - Cloudanwendungen/Templates/mongo.yaml.md","x":1320,"y":2605,"width":300,"height":1290},
+		{"id":"10c2b06cb604a214","type":"file","file":"Working/Schule/Module/Modul 210 - Cloudanwendungen/Templates/mongo-config.yaml.md","x":840,"y":2642,"width":400,"height":238},
+		{"id":"d34a875617e304e6","type":"file","file":"Working/Schule/Module/Modul 210 - Cloudanwendungen/Templates/mongo-secret.yaml.md","x":840,"y":2990,"width":400,"height":290},
+		{"id":"14654094f9a6c5e4","type":"text","text":"# Aufgaben","x":760,"y":-238,"width":1720,"height":2758,"color":"3"},
+		{"id":"6a03543b83287373","type":"file","file":"Working/Schule/Module/Modul 210 - Cloudanwendungen/Aufträge/Auftrag 6.1.md","x":800,"y":-119,"width":540,"height":1819},
+		{"id":"e43d4847a3997d0a","type":"file","file":"Working/Schule/Module/Modul 210 - Cloudanwendungen/Aufträge/Auftrag 6.2.md","x":1920,"y":-119,"width":500,"height":1700},
+		{"id":"f9ba17863f61622a","type":"file","file":"Working/Schule/Module/Modul 210 - Cloudanwendungen/Lösungen/6.1_deployment.yaml.md","x":1420,"y":-180,"width":400,"height":1460},
+		{"id":"8ed9a995af6adcd1","type":"file","file":"Working/Schule/Module/Modul 210 - Cloudanwendungen/Lösungen/6.1_Dockerfile.md","x":1420,"y":1360,"width":400,"height":160},
+		{"id":"f386c9ba42ad2e54","x":1365,"y":1581,"width":510,"height":659,"type":"file","file":"Working/Schule/Module/Modul 210 - Cloudanwendungen/Lösungen/6.2_index.html.md"}
+	],
+	"edges":[]
+}

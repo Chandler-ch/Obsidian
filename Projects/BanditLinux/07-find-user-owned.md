@@ -1,0 +1,2 @@
+--user name: File is owned by specific user.
+--group name: File is owned by specific group (ig)

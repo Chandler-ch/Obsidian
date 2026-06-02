@@ -1,0 +1,3 @@
+In diesem Modul haben wir verschiedene Datenbankenmodelle kennengelernt und sie aus der Konsole her verwaltet.
+
+Unter _One Note_ findet man die ganze Theorie, die ich erstellt habe in PDF-Files. Dazu kommen noch die Kursfolien die ebenfalls in PDF-Files verpackt sind. Unter _PLZ_ findet man Aufgaben zur Postleitzahl. Unter _Test Test_ sind SQL-Skripte die ebenfalls von Aufgaben abgeleitet sind. Unter _sakila_ findet man die Sakila Datenbank, mit welcher Aufgaben durchgeführt worden sind.

@@ -1,0 +1,30 @@
+{
+	"nodes":[
+		{"id":"f05e4c324f8deecc","type":"text","text":"# Verzeichnisse Anlegen - A","x":-1720,"y":-1560,"width":1440,"height":1740,"color":"1"},
+		{"id":"a3530950606ddbf4","type":"file","file":"Working/Schule/Module/Modul 122 - Bash/Auftrag A - Verzeichnisse Anlegen/Bash Skript - A.md","x":-1640,"y":-560,"width":1210,"height":700},
+		{"id":"31207cc9873632cd","type":"file","file":"Working/Schule/Module/Modul 122 - Bash/Auftrag A - Verzeichnisse Anlegen/Aufgabe A - Verzeichnisse Anlegen.md","x":-1640,"y":-1440,"width":1210,"height":800},
+		{"id":"39faf7b57c14155d","type":"text","text":"# Systemabfragen - B","x":680,"y":-1560,"width":1686,"height":1740,"color":"2"},
+		{"id":"feea84849a3363d2","type":"file","file":"Working/Schule/Module/Modul 122 - Bash/Auftrag B - Systemabfragen/Aufgabe B - Systemabfragen.md","x":760,"y":-1440,"width":1520,"height":750},
+		{"id":"cb0bb6fa16f277ab","type":"file","file":"Working/Schule/Module/Modul 122 - Bash/Auftrag B - Systemabfragen/Bash Skript - B.md","x":760,"y":-610,"width":1520,"height":750},
+		{"id":"fc7c36b32c83941f","type":"text","text":"# Emailkonverter\n","x":-504,"y":880,"width":1944,"height":1880,"color":"3"},
+		{"id":"3e82b5b46396c8a4","type":"file","file":"Working/Schule/Module/Modul 122 - Bash/Auftrag C - Emailverteiler/Aufgabe C - Der Emailverteiler.md","x":-400,"y":1000,"width":980,"height":600},
+		{"id":"2495829b5dc6360a","type":"file","file":"Working/Schule/Module/Modul 122 - Bash/Auftrag C - Emailverteiler/Bash Skript - C.md","x":-400,"y":1720,"width":1480,"height":1000},
+		{"id":"b09affa449ec2d77","type":"file","file":"Working/Schule/Module/Modul 122 - Bash/Auftrag C - Emailverteiler/Unterlagen/MOCK_DATA.md","x":640,"y":1000,"width":760,"height":600},
+		{"id":"f28448a69d66bce5","type":"file","file":"Working/Schule/Module/Modul 122 - Bash/NOTED.md","x":-140,"y":320,"width":780,"height":280,"color":"5"},
+		{"id":"42ea28066239269b","type":"text","text":"# Nachschlagwerke\n[https://openbook.rheinwerk-verlag.de/shell_programmierung](https://openbook.rheinwerk-verlag.de/shell_programmierung)\n[https://openbook.rheinwerk-verlag.de/linux](https://openbook.rheinwerk-verlag.de/linux)\n[https://www.gnu.org/software/bash/manual/bash.html](https://www.gnu.org/software/bash/manual/bash.html)\n[https://devhints.io/bash](https://devhints.io/bash)\n[https://dev.to/awwsmm/101-bash-commands-and-tips-for-beginners-to-experts-30je](https://dev.to/awwsmm/101-bash-commands-and-tips-for-beginners-to-experts-30je)\n\n[https://de.wikipedia.org/wiki/Cron](https://de.wikipedia.org/wiki/Cron)\n[Ablage von Log-Files](https://www.cyberciti.biz/faq/linux-log-files-location-and-how-do-i-view-logs-files/)\n\nhttps://gitlab.com/harald.mueller/aktuelle.kurse/-/tree/master/m122","x":-1620,"y":450,"width":620,"height":350,"color":"5"},
+		{"id":"72c5b1ce74f7b0e4","type":"text","text":"# Bash Tutorial von Harald Müller","x":1931,"y":538,"width":3029,"height":3462,"color":"6"},
+		{"id":"e723d0d3f26752ff","type":"file","file":"Working/Schule/Module/Modul 122 - Bash/Theorie/Bash1 - Harald Müller.md","x":2000,"y":680,"width":800,"height":1120},
+		{"id":"f1f23a7d1f7dbe37","type":"file","file":"Working/Schule/Module/Modul 122 - Bash/Theorie/Bash2 - Harald Müller.md","x":2960,"y":680,"width":840,"height":1120},
+		{"id":"ad4fa37b61b25b6d","type":"file","file":"Working/Schule/Module/Modul 122 - Bash/Theorie/Bash3 - Harald Müller.md","x":3960,"y":680,"width":880,"height":1120},
+		{"id":"96ec1b36c4c7a2e1","type":"file","file":"Working/Schule/Module/Modul 122 - Bash/Theorie/Bash5 Tasks - Harald Müller.md","x":2800,"y":1960,"width":720,"height":880},
+		{"id":"86c70dd3e44af8be","type":"file","file":"Working/Schule/Module/Modul 122 - Bash/Theorie/Bash7 Prüfungsvorbereitung - Harald Müller.md","x":3560,"y":1920,"width":1360,"height":920},
+		{"id":"5dacf34588558921","type":"file","file":"Working/Schule/Module/Modul 122 - Bash/Theorie/Bash6 Lösungen - Harald Müller.md","x":2000,"y":2920,"width":2280,"height":1040},
+		{"id":"c17d1b420d0bdbf2","type":"file","file":"Working/Schule/Module/Modul 122 - Bash/Theorie/Bash4 Tasks - Harald Müller.md","x":2000,"y":1980,"width":720,"height":840}
+	],
+	"edges":[
+		{"id":"a20740503e98c69a","fromNode":"f28448a69d66bce5","fromSide":"left","toNode":"f05e4c324f8deecc","toSide":"bottom"},
+		{"id":"9d04bfb2a229cf92","fromNode":"f28448a69d66bce5","fromSide":"right","toNode":"39faf7b57c14155d","toSide":"bottom"},
+		{"id":"e254f41727ef2d4b","fromNode":"f28448a69d66bce5","fromSide":"bottom","toNode":"fc7c36b32c83941f","toSide":"top"},
+		{"id":"941ae1e414ce6eb0","fromNode":"5dacf34588558921","fromSide":"top","toNode":"96ec1b36c4c7a2e1","toSide":"bottom"}
+	]
+}

@@ -1,0 +1,24 @@
+{
+	"nodes":[
+		{"id":"00d74fa9d4937f86","type":"text","text":"## Unique","x":-236,"y":-239,"width":250,"height":60,"color":"1"},
+		{"id":"9f7141adbe89b7f5","type":"text","text":"Wenn es bei Columns mit einem Unique Symbol schon das Wort gibt, was du versucht in dein Input Feld einzugeben, dann schlägt der Input fehl und dein Wert wird nicht gespeichert.","x":-200,"y":-100,"width":301,"height":162,"color":"2"},
+		{"id":"ca601707f8d0306e","type":"text","text":"Unique Index ist das 3. Kreuz und jetzt darf die gleiche Email Adresse nur einmal ausgewählt werden.\n-> AV Nummern, Emails","x":134,"y":-252,"width":246,"height":172,"color":"2"},
+		{"id":"abd2d9c10d3321a8","type":"file","file":"Working/Schule/Module/Modul 162 - Datenbanken/Struktur/Bilder/GetImage (12).png","x":-49,"y":-820,"width":400,"height":377},
+		{"id":"5230fc46126bfcf8","type":"file","file":"Working/Schule/Module/Modul 162 - Datenbanken/Struktur/Bilder/GetImage (11).png","x":57,"y":80,"width":400,"height":251},
+		{"id":"b21dacde0faf609e","type":"text","text":"## Not Null","x":-486,"y":-340,"width":250,"height":60,"color":"1"},
+		{"id":"358eb7acfb8ab855","type":"text","text":"Kann ebenfalls in den Columns eingestelllt werden. Da muss es einen Wert geben.","x":-660,"y":-487,"width":283,"height":89,"color":"2"},
+		{"id":"2bd5b7948e771d64","type":"file","file":"Working/Schule/Module/Modul 162 - Datenbanken/Struktur/Bilder/GetImage (13).png","x":-780,"y":-827,"width":580,"height":328},
+		{"id":"6a3652b6178764ff","type":"text","text":"**AI (AutoIncrement)** macht die Verbindung zwischen den Sachen, welches (AutoIncrement) Verwaltung vom Schlüssel macht das. Da kann man aber nichts einfügen, weil der Primärschlüssel nicht automatisch vergeben wird (ID) AI generier sozusagen von Alleine diesen ID/Primärschlüssel.","x":-1020,"y":-463,"width":310,"height":246,"color":"2"},
+		{"id":"78a17bc89706e2fb","type":"text","text":"Der **Primary Key** ist auch immer Unique. Die ID die zb in Orte ist und dann auch bei Personen verwendet werden kann.\nGeht eigentlich alles Hand in Hand.","x":-600,"y":-225,"width":330,"height":145,"color":"2"},
+		{"id":"8ab326ce4779c209","type":"text","text":"Bei der Struktur steht das auch ob es Auto_incremen ist oder nicht, das msus aber immer (!) stehen. Bei jeder Tabelle.","x":-406,"y":-1000,"width":295,"height":120,"color":"2"}
+	],
+	"edges":[
+		{"id":"ff94c89aae55a492","fromNode":"9f7141adbe89b7f5","fromSide":"top","toNode":"00d74fa9d4937f86","toSide":"bottom"},
+		{"id":"a5c84f9b1600f6ce","fromNode":"ca601707f8d0306e","fromSide":"left","toNode":"00d74fa9d4937f86","toSide":"right"},
+		{"id":"29a4b0e8c480c948","fromNode":"5230fc46126bfcf8","fromSide":"top","toNode":"ca601707f8d0306e","toSide":"bottom"},
+		{"id":"4f6a91725759f442","fromNode":"abd2d9c10d3321a8","fromSide":"bottom","toNode":"ca601707f8d0306e","toSide":"top"},
+		{"id":"89f9d06744221ff9","fromNode":"358eb7acfb8ab855","fromSide":"right","toNode":"b21dacde0faf609e","toSide":"top"},
+		{"id":"79aa922a3aa6582a","fromNode":"6a3652b6178764ff","fromSide":"top","toNode":"2bd5b7948e771d64","toSide":"left"},
+		{"id":"5d1b605d1fc3434b","fromNode":"8ab326ce4779c209","fromSide":"bottom","toNode":"2bd5b7948e771d64","toSide":"top"}
+	]
+}

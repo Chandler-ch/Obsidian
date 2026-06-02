@@ -1,0 +1,257 @@
+{
+  "main": {
+    "id": "b317dabb04707c7f",
+    "type": "split",
+    "children": [
+      {
+        "id": "8798a370711b35d4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "012bef39cda95db5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Projects/BanditLinux/03_Spaces-in-file-name.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "03_Spaces-in-file-name"
+            }
+          },
+          {
+            "id": "1b0c4e7ff4f57955",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Projects/BanditLinux/06-find.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "06-find"
+            }
+          },
+          {
+            "id": "43a872c494fe28f7",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Gelernte Software/Program Languages/AAA General Knowledge/Exceptions.canvas",
+                "viewState": {
+                  "x": 239,
+                  "y": 281,
+                  "zoom": 0
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Exceptions"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "b1374a5693a28040",
+    "type": "split",
+    "children": [
+      {
+        "id": "841f7c75b40ab17c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "811cbc929ca4db27",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Dateiexplorer"
+            }
+          },
+          {
+            "id": "b5ad534b44cb0d5b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "quarkus",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Suchen"
+            }
+          },
+          {
+            "id": "6f5cf467aa9bd906",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "65c6d012b582eaa6",
+    "type": "split",
+    "children": [
+      {
+        "id": "1f47eb27b1641bb9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0b7e56c094ed8ad9",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Rückverweise"
+            }
+          },
+          {
+            "id": "6abcd7b6c093f083",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "obsidian/Gelernte Software/Mosh-Courses/Fundamentals/Ultimate_Java_Course/2_Object-oriented_Programming/2_Classes.canvas",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 2_Classes"
+            }
+          },
+          {
+            "id": "aea4683e6cf1b624",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "71205e82eb0dc616",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "obsidian/Gelernte Software/Mosh-Courses/Fundamentals/Ultimate_Java_Course/2_Object-oriented_Programming/2_Classes.canvas"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 2_Classes"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Schnellauswahl öffnen": false,
+      "graph:Graph-Ansicht öffnen": false,
+      "canvas:Neuen Canvas erstellen": false,
+      "daily-notes:Heutige Notiz öffnen": false,
+      "templates:Vorlage einfügen": false,
+      "command-palette:Befehlspalette öffnen": false,
+      "bases:Neue Base erstellen": false
+    }
+  },
+  "active": "43a872c494fe28f7",
+  "lastOpenFiles": [
+    "Projects/BanditLinux/07-find-user-owned.md",
+    "Projects/BanditLinux/06-find.md",
+    "Projects/BanditLinux/Credentials.md",
+    "Projects/BanditLinux/02_Cat_-.md",
+    "Projects/BanditLinux/03_Spaces-in-file-name.md",
+    "Gelernte Software/Program Languages/AAA General Knowledge",
+    "Gelernte Software/Visual-Studio-Code/Exceptions.md",
+    "Gelernte Software/Program Languages/AAA General Knowledge/Exceptions.canvas",
+    "Gelernte Software/Visual-Studio-Code/Visual_Studio_Tips_Tricks.canvas",
+    "Gelernte Software/Mosh-Courses/4_Mobile_Development/2_Ultimate_React_Native/3_Layout.canvas",
+    "Gelernte Software/Mosh-Courses/4_Mobile_Development/2_Ultimate_React_Native/2_Fundamental_Concepts.canvas",
+    "Gelernte Software/Mosh-Courses/4_Mobile_Development/2_Ultimate_React_Native/1_Getting_Started.canvas",
+    "Gelernte Software/Mosh-Courses/4_Mobile_Development/2_Ultimate_React_Native/4_Styling.canvas",
+    "Gelernte Software/Mosh-Courses/4_Mobile_Development/2_Ultimate_React_Native/5_Lists.canvas",
+    "Gelernte Software/Mosh-Courses/4_Mobile_Development/2_Ultimate_React_Native/6_Input_Components.canvas",
+    "Gelernte Software/Mosh-Courses/4_Mobile_Development/2_Ultimate_React_Native/7_Forms.canvas",
+    "Gelernte Software/Mosh-Courses/4_Mobile_Development/2_Ultimate_React_Native/8_Additional_Improvements.canvas",
+    "Allgemein/Tags-Bezeichnungen.md",
+    "Allgemein/ToDos.md",
+    "Gelernte Software/Visual-Studio-Code",
+    "Working/Schule/Allgemeinwissen-Canvas/Bilder/Pasted image 20260507120010.png",
+    "Gelernte Software/Program Languages/Docker",
+    "Projects/BanditLinux/01-SSH-Connect.md",
+    "Projects/BanditLinux",
+    "Projects",
+    "Gelernte Software/Program Languages/CSharp/Basics/Random.md",
+    "Gelernte Software/Program Languages/CSharp/Basics/InterfaceReference.md",
+    "Gelernte Software/Visual-Studio/Shortcuts",
+    "Gelernte Software/Visual-Studio",
+    "Gelernte Software/DBs",
+    "Gelernte Software/Program Languages/CSharp/Basics/ConstantVariables.md",
+    "Gelernte Software/Program Languages/CSharp/Basics",
+    "Gelernte Software/Program Languages/CSharp",
+    "Gelernte Software/DBs/PostgreSQL/Tipps&Tricks/TableReferenz.md",
+    "Gelernte Software/DBs/PostgreSQL/Tipps&Tricks/FastViewEdit.md",
+    "Gelernte Software/DBs/PostgreSQL/Tipps&Tricks/Bilder/FastViewEdit.png",
+    "Working/Schule/Modul Canvas/Unbenannt.md",
+    "Working/Schule/Module/Modul 320 - DeepJava/Java Course/Intermediate/Pictures/Objects.png",
+    "Working/Schule/Module/Modul 320 - DeepJava/Java Course/Intermediate/Pictures/KlassenTest.png",
+    "Working/Schule/Module/Modul 320 - DeepJava/Java Course/Intermediate/Pictures/KlassenMethoden.png",
+    "Working/Schule/Module/Modul 320 - DeepJava/Java Course/Intermediate/Pictures/KlassenInstanz.png",
+    "Working/Schule/Module/Modul 320 - DeepJava/Java Course/Intermediate/Pictures/KlassenEmployee.png",
+    "Working/Schule/Module/Modul 320 - DeepJava/Java Course/Intermediate/Pictures/InheritanceOverriding.png",
+    "Working/Schule/Module/Modul 320 - DeepJava/Java Course/Intermediate/Pictures/InheritanceLugi.png",
+    "Working/Schule/Module/Modul 320 - DeepJava/Java Course/Intermediate/Pictures/InheritanceComparing.png",
+    "Working/Schule/Module/Modul 450 - Testing/Übungen/Working Projects/1_autohaendler.md",
+    "Working/Schule/Module/Modul 347 - Container/KN07 - Kubernetes II/Demo-Projekt/webapp.yaml.md",
+    "Working/Schule/Module/Modul 347 - Container/KN07 - Kubernetes II/Demo-Projekt/mongo.yaml.md",
+    "Working/Schule/Module/Modul 347 - Container/KN07 - Kubernetes II/Demo-Projekt/mongo-secret.yaml.md",
+    "Working/Schule/Module/Modul 347 - Container/KN07 - Kubernetes II/Demo-Projekt/mongo-config.yaml.md",
+    "Working/Schule/Module/Modul 347 - Container/KN04 - Docker Compose/PHP/info.php.md",
+    "Working/Schule/Module/Modul 347 - Container/KN04 - Docker Compose/PHP/Dockerfile.md",
+    "Working/Schule/Module/Modul 347 - Container/KN04 - Docker Compose/PHP/db.php.md",
+    "Working/Schule/Module/Modul 347 - Container/KN02 - Dockerfile/PHP/info.php.md",
+    "Working/Schule/Module/Modul 347 - Container/KN02 - Dockerfile/PHP/Dockerfile.md",
+    "Working/Schule/Module/Modul 347 - Container/KN02 - Dockerfile/PHP/db.php.md"
+  ]
+}

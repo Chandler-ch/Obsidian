@@ -1,0 +1,10 @@
+{
+	"nodes":[
+		{"id":"2ce128ab39a52f5c","type":"text","text":"## Was ist Kardinalität?\nWieviel etwas zu etwas gehört.\nZB, Tabelle Torben mag Schlittschuhfahren und Elias Tennis. Jan mag auch Schlittschuhfahren aka die Kardinalität der Menschen (Torben, Elias, Jan) ist 1 und die der Hobbies (Schlittschuhfahren, Tennis) unbegrenzt. Also m.","x":-420,"y":-240,"width":367,"height":256,"color":"1"},
+		{"id":"bf85df42805c2814","x":-547,"y":160,"width":1066,"height":286,"type":"file","file":"Working/Schule/Module/Modul 162 - Datenbanken/Struktur/Bilder/Kardinalitäten.png"},
+		{"id":"56feb80b38a4a029","type":"text","text":"### P_H Transformationstabelle,  \n\nRelation - Beziehung mehrere Hobbies zb P_H \n\nKardinalität Orte = 1 ein Ort und oben m = mehrere Personen können an einem Ort wohnen = fk_O \n\nM = mehrmals vertretbar beim gegenüber","x":-281,"y":446,"width":800,"height":194,"color":"3"},
+		{"id":"d013608a2a03ee35","type":"text","text":"In MySQL Workbench zuerst Personen (1) anwählen und dann die Hobbies (m) mit der durchgezogenen Linie!","x":-236,"y":16,"width":272,"height":119,"color":"3"},
+		{"id":"d50a8c533988eef5","type":"text","text":"### Mögliche Kardinalitäten\n- m = 1 bis unendlich\n- C = 0/1\n- 1 = genau 1\n- Mc = 0, 1 bis unendlich","x":119,"y":-171,"width":319,"height":187,"color":"2"}
+	],
+	"edges":[]
+}

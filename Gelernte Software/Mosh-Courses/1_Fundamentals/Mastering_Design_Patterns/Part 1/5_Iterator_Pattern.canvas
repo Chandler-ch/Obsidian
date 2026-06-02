@@ -1,0 +1,17 @@
+{
+	"nodes":[
+		{"id":"86477b6b80fc2fb9","type":"text","text":"https://members.codewithmosh.com/courses/design-patterns-part1-1/lectures/13732430","x":-379,"y":-208,"width":756,"height":51,"color":"6"},
+		{"id":"992589fee56dc09d","type":"text","text":"# 1- The Problem (6:07)\n#Java \nDas Projekt ist so silly und lässt mich fragen ob ich das alles einfach skippen kann.\n\nBasically Interface nicht benutzt und ne Sache ausgewechselt HUUUH WHAT TO DO","x":-379,"y":-157,"width":759,"height":365,"color":"2"},
+		{"id":"5cbf116fa3e541b7","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Mastering_Design_Patterns/Part 1/Bilder/5_1.png","x":-379,"y":208,"width":759,"height":427},
+		{"id":"99694abda488839b","type":"text","text":"https://members.codewithmosh.com/courses/design-patterns-part1-1/lectures/13732431","x":460,"y":-208,"width":756,"height":51,"color":"6"},
+		{"id":"0d5637e36d97cad1","type":"text","text":"# 2- Solution (4:06)\n#Java \nCrazy er macht das raus in ne andere Klasse das hätte ich ja nie gedacht what er macht sogar ein Interface krank abstraktität","x":460,"y":-157,"width":759,"height":365,"color":"2"},
+		{"id":"7c998759bc44cd6f","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Mastering_Design_Patterns/Part 1/Bilder/5_2.png","x":460,"y":208,"width":759,"height":427},
+		{"id":"57076a494c30ef87","type":"text","text":"https://members.codewithmosh.com/courses/design-patterns-part1-1/lectures/13732429","x":1320,"y":-208,"width":756,"height":51,"color":"6"},
+		{"id":"f7f3045750681446","type":"text","text":"# 3- Solution (4:06)\n#Java \nEr erklärt quasi alles was wir schon wissen aber halt im Code, falls euch das Interessiert schaut bitte Interfaces an und so stuff. Interessiert mich jetzt nicht gross.","x":1320,"y":-157,"width":759,"height":365,"color":"2"},
+		{"id":"937030624b075f40","type":"text","text":"https://members.codewithmosh.com/courses/design-patterns-part1-1/lectures/13732427","x":2180,"y":-208,"width":756,"height":51,"color":"6"},
+		{"id":"ba2c8f18179536ed","type":"text","text":"# 4- Benefits (3:51)\n#Java \nWir ersetzen die normale String Klasse mit einer von einer festen Grösse.\nLiterally wir müssen nur die Dinge umschreiben wie wir sie schon 5x gemacht haben lmao\nAlter ist das lächerlich, ich bin so wütend","x":2180,"y":-157,"width":759,"height":365,"color":"2"},
+		{"id":"e612fd108bb84760","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Mastering_Design_Patterns/Part 1/Bilder/5_3 1.png","x":1320,"y":208,"width":759,"height":427},
+		{"id":"6397af7ee2350eea","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Mastering_Design_Patterns/Part 1/Bilder/5_4.png","x":2180,"y":208,"width":759,"height":428}
+	],
+	"edges":[]
+}

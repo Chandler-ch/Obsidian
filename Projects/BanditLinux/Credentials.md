@@ -1,0 +1,16 @@
+URL: bandit.labs.overthewire.org
+PORT: 2220
+### bandit0
+Passwort: bandit0
+#### bandit1
+Passwort: ZjLjTmM6FvvyRnrb2rfNWOZOTa6ip5If
+#### bandit2
+Passwort: 263JGJPfgU6LtdEvgfWU1XP5yac29mFx
+#### bandit3
+Passwort: MNk8KNH3Usiio41PRUEoDFPqfxLPlSmx
+#### bandit4
+Passwort: 2WmrDFRmJIq3IPxneAaMGhap0pFhF3NJ
+#### bandit5
+Passwort: 4oQYVPkxZOOEOO5pTW81FB8j8lxXGUQw
+#### bandit6
+Password: HWasnPhtq9AVKe0dmk45nxy20cvUa6EG

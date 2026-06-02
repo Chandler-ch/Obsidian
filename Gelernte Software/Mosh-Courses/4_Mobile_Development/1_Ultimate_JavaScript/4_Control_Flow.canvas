@@ -1,0 +1,32 @@
+{
+	"nodes":[
+		{"id":"20e0ec7959235f28","type":"text","text":"https://members.codewithmosh.com/courses/javascript-basics-for-beginners-1/lectures/5088012","x":-389,"y":-204,"width":779,"height":51,"color":"6"},
+		{"id":"bb09ed38f2688f93","type":"text","text":"# 1. If...else (5:23)\n#JavaScript \n\nErklärung zu If und Else.","x":-389,"y":-153,"width":779,"height":357,"color":"2"},
+		{"id":"4157121355a00c38","type":"file","file":"Gelernte Software/Mosh-Courses/4_Mobile_Development/1_Ultimate_JavaScript/Bilder/Pasted image 20250425101802.png","x":-389,"y":204,"width":779,"height":438},
+		{"id":"c27ec72590d9edee","type":"text","text":"https://members.codewithmosh.com/courses/javascript-basics-for-beginners-1/lectures/5088018","x":460,"y":-204,"width":779,"height":51,"color":"6"},
+		{"id":"8a1f65321b23d399","type":"text","text":"# 2- Switch...case (4:41)\n#JavaScript \n\nErklärung zu Switch Case.","x":460,"y":-153,"width":779,"height":357,"color":"2"},
+		{"id":"705a06af1d6d965e","type":"file","file":"Gelernte Software/Mosh-Courses/4_Mobile_Development/1_Ultimate_JavaScript/Bilder/Pasted image 20250425101854.png","x":460,"y":204,"width":779,"height":438},
+		{"id":"cc202f945269be27","type":"text","text":"https://members.codewithmosh.com/courses/javascript-basics-for-beginners-1/lectures/5088021","x":1320,"y":-204,"width":779,"height":51,"color":"6"},
+		{"id":"3ff4f2d72553bde4","type":"text","text":"# 3- For (5:50)\n#JavaScript \n\nErklärung zu For Loop.","x":1320,"y":-153,"width":779,"height":357,"color":"2"},
+		{"id":"f49a2a979cf0d572","type":"file","file":"Gelernte Software/Mosh-Courses/4_Mobile_Development/1_Ultimate_JavaScript/Bilder/Pasted image 20250425102008.png","x":1320,"y":204,"width":779,"height":438},
+		{"id":"2011bc466e1058aa","type":"text","text":"https://members.codewithmosh.com/courses/javascript-basics-for-beginners-1/lectures/5088019","x":2160,"y":-204,"width":779,"height":51,"color":"6"},
+		{"id":"30ccbf041ca2dde2","type":"text","text":"# 4- While (2:11)\n#JavaScript \n\nErklärung zum While Loop.","x":2160,"y":-153,"width":779,"height":357,"color":"2"},
+		{"id":"ef84609d58f92ced","type":"file","file":"Gelernte Software/Mosh-Courses/4_Mobile_Development/1_Ultimate_JavaScript/Bilder/Pasted image 20250425102050.png","x":2160,"y":204,"width":779,"height":438},
+		{"id":"08bb88c3b4fb3449","type":"text","text":"https://members.codewithmosh.com/courses/javascript-basics-for-beginners-1/lectures/5088020","x":-389,"y":720,"width":779,"height":51,"color":"6"},
+		{"id":"698bfcdc80b1bd9a","type":"text","text":"# 5- Do...while (3:29)\n#JavaScript \n\nErklärung zum Do While Loop.","x":-389,"y":771,"width":779,"height":357,"color":"2"},
+		{"id":"280f0958a09d43a8","type":"file","file":"Gelernte Software/Mosh-Courses/4_Mobile_Development/1_Ultimate_JavaScript/Bilder/Pasted image 20250425102140.png","x":-389,"y":1128,"width":779,"height":438},
+		{"id":"869c5e08fbadf6f5","type":"text","text":"https://members.codewithmosh.com/courses/javascript-basics-for-beginners-1/lectures/5088022","x":460,"y":720,"width":779,"height":51,"color":"6"},
+		{"id":"972e9597d223c192","type":"text","text":"# 6- Infinite Loops (2:42)\n#JavaScript \nErklärung zu negativen infinite Loops welche den Browser zerstören.","x":460,"y":771,"width":779,"height":357,"color":"2"},
+		{"id":"5b62f1620c5e5ecd","type":"file","file":"Gelernte Software/Mosh-Courses/4_Mobile_Development/1_Ultimate_JavaScript/Bilder/Pasted image 20250425102231.png","x":460,"y":1128,"width":779,"height":438},
+		{"id":"caab4dbb70b6f502","type":"text","text":"https://members.codewithmosh.com/courses/javascript-basics-for-beginners-1/lectures/5088023","x":1320,"y":720,"width":779,"height":51,"color":"6"},
+		{"id":"5d6254d8a96539ec","type":"text","text":"# 7- For...in (4:25)\n#JavaScript \nWir iterieren über ein Array oder ein Objekt. Naja generell über ein Array einfach nur. Und dann können wir für jedes Objekt Code ausführen lassen.\n\nFÜR OBJECTS","x":1320,"y":771,"width":779,"height":357,"color":"2"},
+		{"id":"9099a4c5689fcaaf","type":"file","file":"Gelernte Software/Mosh-Courses/4_Mobile_Development/1_Ultimate_JavaScript/Bilder/Pasted image 20250425105113.png","x":1320,"y":1128,"width":779,"height":438},
+		{"id":"ce0c2a700412c430","type":"text","text":"https://members.codewithmosh.com/courses/javascript-basics-for-beginners-1/lectures/5088024","x":2160,"y":720,"width":779,"height":51,"color":"6"},
+		{"id":"f81a07e79880e2b5","type":"text","text":"# 8- For...of (1:15)\n#JavaScript \nHier iterieren wir über Arrays spezifisch. Somit haben wir kein Index oder sowas.\n\nFÜR ARRAYS","x":2160,"y":771,"width":779,"height":357,"color":"2"},
+		{"id":"67223e77a38ea8db","type":"file","file":"Gelernte Software/Mosh-Courses/4_Mobile_Development/1_Ultimate_JavaScript/Bilder/Pasted image 20250425105229.png","x":2160,"y":1128,"width":779,"height":438},
+		{"id":"6f50a23cfc870e7e","type":"text","text":"https://members.codewithmosh.com/courses/javascript-basics-for-beginners-1/lectures/5088025","x":-389,"y":1640,"width":779,"height":51,"color":"6"},
+		{"id":"71b083f3fdce5693","type":"text","text":"# 9- Break and Continue (2:34)\n#JavaScript \nIn einem Loop können wir dies benutzen.\n\nBREAK macht dass wir aus einem Loop ausbrechen können.\n\nCONTINUE macht dass wir eine zweite Condition im Loop ausführen können, welche den Loop aber nicht unterbricht. Aka es springt direkt zurück an den Anfang.\nMosh sagt aber es ist ugly das zu benutzen oh","x":-389,"y":1691,"width":779,"height":357,"color":"2"},
+		{"id":"16868505bf4ce0c5","type":"text","text":"# EXERCISES\nDanach kommen sehr viele lange Exercises, kann man gerne reinschauen falls man möchte. Ich finde die sehr einfach und konnte alle im Kopf lösen.","x":1139,"y":1720,"width":1140,"height":150,"color":"4"}
+	],
+	"edges":[]
+}

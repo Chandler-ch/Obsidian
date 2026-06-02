@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"9821945f28dbffa3","type":"text","text":"## Strukturiert\nStrukturiert, aber bei falschem Namen, Schreibfehler etc. funktioniert nichts.\nBasically Formulare.","x":-20,"y":-374,"width":217,"height":186,"color":"6"},
+		{"id":"1eede213dd50666b","type":"text","text":"## Unstrukturiert\nWhatsapp Chats oder Telegram Chats","x":-280,"y":-342,"width":233,"height":123,"color":"6"},
+		{"id":"5acf4c68d542c940","type":"text","text":"## Stark Strukturiert\nDatenbank mit IDs, Tabellen, alles ist sauber aufgeschrieben.","x":220,"y":-342,"width":260,"height":143,"color":"6"},
+		{"id":"9699dd84c31632b9","type":"file","file":"Working/Schule/Module/Modul 162 - Datenbanken/Struktur/Bilder/Starke Struktur 1.png","x":-253,"y":-160,"width":684,"height":300,"color":"#e307f2"}
+	],
+	"edges":[]
+}

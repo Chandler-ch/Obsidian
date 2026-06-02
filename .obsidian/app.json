@@ -1,0 +1,7 @@
+{
+  "alwaysUpdateLinks": true,
+  "readableLineLength": false,
+  "promptDelete": false,
+  "newFileLocation": "current",
+  "attachmentFolderPath": "./"
+}

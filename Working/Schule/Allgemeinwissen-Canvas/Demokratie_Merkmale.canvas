@@ -1,0 +1,15 @@
+{
+	"nodes":[
+		{"id":"bd8cd5bbc88936b0","x":320,"y":-544,"width":290,"height":264,"color":"3","type":"group","label":"Staatsgewalt"},
+		{"id":"4fea59cedf46b554","x":-202,"y":-524,"width":250,"height":60,"color":"1","type":"text","text":"MACHT"},
+		{"id":"32b5128f5e8c5a9c","x":-202,"y":-280,"width":250,"height":240,"color":"6","type":"text","text":"Staatsbürger*innen\n![[Pasted image 20260507120010.png]]"},
+		{"id":"93ea43dff9870a4d","x":340,"y":-524,"width":250,"height":60,"type":"text","text":"Parlament"},
+		{"id":"d09406bb82b5701f","x":340,"y":-440,"width":250,"height":60,"type":"text","text":"Regierung"},
+		{"id":"89e626970a830564","x":340,"y":-360,"width":250,"height":60,"type":"text","text":"Gerichte"},
+		{"id":"1f0b81b34ee1df29","x":-360,"y":0,"width":634,"height":97,"color":"4","type":"text","text":"- Alle Bürger haben vor dem Gesetz die gleichen Freiheiten, Rechte und Pflichte\n- Die Freiheiten sind durch eine klare Rechtsordnung garantiert\n- Vielzahl von Parteien politisieren demokratisch"},
+		{"id":"953433021f054c1e","x":-680,"y":-240,"width":413,"height":160,"color":"4","type":"text","text":"## Prinzip der Rechtsstaatlichkeit\n- Garantie der Grundrechte\n- Unabhänige Rechtssprechung\n- Unabhängige Rechtsweggarantie"}
+	],
+	"edges":[
+		{"id":"2cf750f8a4af3dbe","fromNode":"32b5128f5e8c5a9c","fromSide":"top","toNode":"4fea59cedf46b554","toSide":"bottom","color":"6","label":"Wahlen/Abstimmungen"}
+	]
+}

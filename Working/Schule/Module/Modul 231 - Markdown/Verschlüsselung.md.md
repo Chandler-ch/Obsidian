@@ -1,0 +1,6 @@
+#Security
+Als erstes muss man die Applikation Kleopatra herunterladen und mit ihr einen eigenen, privaten Schlüssel erstellen. Dann muss man auf Gitlab den öffentlichen Schlüssel von Herr Kälin herunterladen, wichtig ist hierbei dass es eine .asc Datei ist, denn anderfalls würde das nicht funktionieren. Dieses File importiert man dann in Kleopatra als Key.
+## Noteblock
+Nachdem man alles gesetupded hat, kann man indem man in der Leiste auf "Notizblock" klickt, einen Text erstellen, welchen man verschlüsseln kann und den nur ich mit meinem privaten Schlüssel und Herr Kälin mit seinem öffentlichen Schlüssel entschlüsseln kann. Vorausgesetzt ich habe den Schlüssel zuvor ausgewählt unter "andere Benutzer". Bei Bedarf kann man den Text unter "Notizblock entschlüsseln/prüfen" wieder entschlüsseln/lesbar machen und somit sollte das Experiment theoretisch funktionieren. Man kann den Noteblock theoretisch noch irgendwie exportieren und dann anstatt den Hash, die Datei schicken, jedoch habe ich nichts gefunden wie das möglich sein könnte.
+## Datei verschlüsseln
+Es gibt noch einen zweiten Weg, ganz Links auf der Leiste gibt es einen Button mit der aufschrift "Signieren/Verschlüsseln" Wenn man hier zuvor eine Notepad Datei erstellt hat, kann man dieses File selecten und diese wird dann dort verschlüsselt. Dann hat man den Text auch als Datei.

@@ -1,0 +1,19 @@
+#Security
+Es gibt viele Passwordmanager auf dem Markt. Es soll dafür sorgen, dass man viele gute Passwörter hat, welche man sich nicht merken muss. Demnach muss der Dienst aber auch wirklich gut verschlüsselt sein, damit Hacker nicht an die Passwörter drankommen können.
+## 1Password
+Der Dienst den mein Vater nutzt ist 1Password. Ich habe es auch bei mir installiert und kenn mich deswegen ein wenig aus. 1Password ist wie ein Safe. Es gibt ein Masterpassword, welches man eingeben kann und damit in die App reinkommt. In der App gibt es dann verschiedene Tabs, mit allen Diensten, die man eingespeichert hat und deren Passwörter.
+![Beschreibung](https://de.moyens.net/wp-content/uploads/2022/01/1642246817_710_Enpass-vs-1Password-Das-ist-ein-besserer-Passwort-Tresor.jpg)
+Im Grunde musst du somit nur das Masterpassword auswendig können und schon sollten all deine Passwörter gut und sicher verstaut sein.
+Das Ding ist nur es gibt die funktion, dass wenn man ein Passwort aus 1Password benutzen will, man nur die FaceID oder den Fingerabdruck scannen muss und schon hat man Zugriff auf alle eingespeicherten Daten und Passwörter die sich in der App befinden.
+Das geht sogar mit dem Masterpasswort. Man kann auf den Schlüssel drücken, die FaceID bestätigen und schon sieht man alle Passwörter und alle Dienste die dazu gehören. Weiss nicht ich vertrau dem nicht so wirklich.
+Ausserdem habe ich gehört, dass vor kurzem 1Password geknackt worden sei und jetzt viele Passwörter im Umlauf sind. Ich weiss nicht so recht. Aber alles in allem sind das die Merkmale von 1Password:
+-Liste mit Tabs die zu den Passwörtern führen
+-Ein Masterpassword was den Zugang verwehrt
+-Mit FaceID oder Fingerabdruck auf den Webseiten geschützt
+-Bei App Löschung löschen sich auch die Daten
+## LastPass
+Es gibt sehr viele Authentifikationsmöglichkeiten bei dieser Software.
+Da gibt es einerseits eine eigene Push-Benachrichtigung mit Verifizierungscode von LastPass selber, Google Authentificator mit dem gleichen Prinzip, Microsoft Authentificater welches einmalige Verifizierungscodes auf dem Smartphone erstellt, Toopher was auch Push-Benachrichtigungen an das Smartphone sendet um die Anmeldung zu bestätigen, Duo Security welches Verifizierungscodes sendet und Grid eine ausdruckbare Tabelle mit Ziffern und Buchstaben aus denen man verschiedene Werte eingeben muss bei der Anmeldung. Für Premium Nutzer gibt es noch Yubico welches ein USB-Gerät ist welches einmalige Verifizierungscodes erstellt, Fingerprint und für die Buisness Nutzer gibt es noch Salesforce Authentificater was push Benachrichtigungen an das Smartphone schickt, um die Anmeldung zu bestätigen.
+Wenn man wollen würde könnte jedes einzelne davon angeschalten werden. Die Frage, die ich mir nun halt einfach stelle, ist ob das so viel Sinn macht, soviele Sicherheitsauthentifikationen per Push-Benachrichtigung zu bekommen. Sollte man nicht wenn man eines abfangen kann, jedes abfangen können? Sie basieren ja alle oberflächlich gesehen auf der gleichen Technik. Wenn man die Handynummer oder ähnliches rausbekommt, oder abfangen kann, ist es ziemlich unsicher und vorbei. Da hätte ich mir mehr Abwechslungsreichere Techniken gewünscht statt viele, die auf dem selben Prinzip funktionieren.
+Was ist aber gut finde, ist, dass es sogenannte Einmalpasswörter gibt. Das sind Passwörter, welche du einmal verwenden kannst, wenn du dich auf einem anderen Gerät anmeldest. So musst du dein Masterpasswort nicht eingeben, sondern kannst dieses noch einmal schützen und musst es nicht herausgeben. Grosse Frage hierbei ist nun einfach, ob es sicher genug ist wenn man dieses Einmalpasswort eingeben kann. Man könnte mit so einem Einmalpasswort theoretisch ja auch als Hacker einfach das Masterpassword umgehen oder nicht?
+Ansonsten ist es recht ähnlich zu 1Password, nur auf dem Computer. Grosser Pluspunkt hier ist aber auch, dass es gratis ist. Was es aber auch irgendwie ein wenig unseriöser erscheinen lässt.

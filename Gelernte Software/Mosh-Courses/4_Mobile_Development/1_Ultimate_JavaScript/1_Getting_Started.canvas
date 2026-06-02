@@ -1,0 +1,20 @@
+{
+	"nodes":[
+		{"id":"d0c6facc75691e5d","type":"text","text":"https://members.codewithmosh.com/courses/javascript-basics-for-beginners-1/lectures/5088148","x":-379,"y":-208,"width":779,"height":51,"color":"6"},
+		{"id":"fd1241a4f20967be","type":"text","text":"# 2- What is JavaScript (4:40)\n#JavaScript \nWas ist JavaScript?\nEine der grössten Programmierlanguages. Ziemlich jeder benutzt JavaScript.\n\nWas kann man mit JavaScript machen?\n- WebPages\n- Mobile Apps\n- Networking Apps, Videostreaming Services\n- Games\n\nWo runnt JavaScript denn drauf?\n- Browser\n- Node (C++ Programm mit der Engine)","x":-379,"y":-157,"width":779,"height":357,"color":"2"},
+		{"id":"56b44bb7b1e90679","type":"file","file":"Gelernte Software/Mosh-Courses/4_Mobile_Development/1_Ultimate_JavaScript/Bilder/1_1.png","x":-379,"y":200,"width":783,"height":440},
+		{"id":"845f44d02b52ac7d","type":"text","text":"https://members.codewithmosh.com/courses/javascript-basics-for-beginners-1/lectures/5087883","x":520,"y":-208,"width":779,"height":51,"color":"6"},
+		{"id":"dbb283d82453e98c","type":"text","text":"# 3- Setting Up the Development Environment (3:09)\n#HTML #JavaScript \nWir downloaden Visual Studio Code, Node von Nodejs.org\n\nWenn man ! und dann TAB drückt, generiert Visual Studio Code ein Basic HTML Seitending was sehr nützlich und angenehm zum verwenden ist.\n\nDann holen wir uns noch den Liveserver und machen ne kleine Demo.","x":520,"y":-157,"width":779,"height":357,"color":"2"},
+		{"id":"176f7e1673a1e2b6","type":"file","file":"Gelernte Software/Mosh-Courses/4_Mobile_Development/1_Ultimate_JavaScript/Bilder/1_3.png","x":520,"y":200,"width":779,"height":438},
+		{"id":"fff3c3f04c31e2f3","type":"text","text":"https://members.codewithmosh.com/courses/javascript-basics-for-beginners-1/lectures/5087881","x":1400,"y":-208,"width":779,"height":51,"color":"6"},
+		{"id":"5d849c2425b35800","type":"text","text":"# 4- JavaScript in Browsers (3:47)\n#HTML #JavaScript \nJavaScript runnt man am besten unten im Body Teil. Das ist bisschen nativer für den Browser weil er eigentlich alles von oben nach unten runnt und so.\n\nIn Codeblöcken sagen wir immer nur whys oder hows","x":1400,"y":-157,"width":779,"height":357,"color":"2"},
+		{"id":"0a1b387e780533f4","type":"file","file":"Gelernte Software/Mosh-Courses/4_Mobile_Development/1_Ultimate_JavaScript/Bilder/1_4.png","x":1400,"y":200,"width":779,"height":439},
+		{"id":"2d63da3d4cbcfa51","type":"text","text":"https://members.codewithmosh.com/courses/javascript-basics-for-beginners-1/lectures/5087882","x":80,"y":738,"width":779,"height":51,"color":"6"},
+		{"id":"be94265888e834c4","type":"text","text":"# 5- Seperation of Concerns (2:04)\n#HTML #JavaScript \nWir fügen quasi ein externes JavaScript File in unser HTML File rein.","x":80,"y":789,"width":779,"height":357,"color":"2"},
+		{"id":"915409a2e076572a","type":"file","file":"Gelernte Software/Mosh-Courses/4_Mobile_Development/1_Ultimate_JavaScript/Bilder/1_5.png","x":80,"y":1146,"width":779,"height":438},
+		{"id":"a274c19a7afdf183","type":"text","text":"https://members.codewithmosh.com/courses/javascript-basics-for-beginners-1/lectures/5087884","x":960,"y":738,"width":779,"height":51,"color":"6"},
+		{"id":"3f306a307c10fee5","type":"text","text":"# 6- JavaScript in Node (1:50)\n#JavaScript \nWir führen JavaScript in Node aus.\n\nAusserdem wird gezeigt, wie man in Visual Studio ein Terminal aufmacht.","x":960,"y":789,"width":779,"height":357,"color":"2"},
+		{"id":"3695cdf6190b7fa0","type":"file","file":"Gelernte Software/Mosh-Courses/4_Mobile_Development/1_Ultimate_JavaScript/Bilder/1_6.png","x":960,"y":1140,"width":779,"height":438}
+	],
+	"edges":[]
+}

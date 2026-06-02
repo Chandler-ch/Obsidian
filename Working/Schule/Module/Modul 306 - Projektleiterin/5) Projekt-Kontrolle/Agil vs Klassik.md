@@ -1,0 +1,6 @@
+#Projektmanagement #Diagramm 
+Der Leitgedanke des iterativen Vorgehensmodell basiert auf Flexibilität, Anpassung und Selbstorganisation. Wohingegen im klassischen Phasenmodell das Projekt bereits vorab phasenorientiert durchgeplant wird.
+Die Vorteile des agilen Vorgehens sind unter anderem der stark ausgeprägte Teamgedanke, und der kontinuierliche Verbesserungsprozess durch Sprints. Nach jedem Sprint folgt immer eine Retrospektive, um aus den gemachten Erfahrungen zu lernen.
+Doch auch die strikte Vorabplanung der klassischen Phasenmodelle hat einige Vorteile. 
+Zum einen hat das Projektteam eine klare Vorgabe dazu, wie das Projekt ablaufen soll. Dadurch können u.a. die Ressourcen für die gesamte Projektdauer fest zugeteilt und die Kosten des Projektes bereits im Voraus geschätzt werden. Zum anderen ermöglichen klassische Methoden, die Vorab-Vereinbarung des Endtermins und geben dem Auftraggeber damit eine gewisse Sicherheit.
+Unternehmen unterscheiden üblicherweise strikt zwischen Projekten nach klassischen oder agilen Prinzipien.

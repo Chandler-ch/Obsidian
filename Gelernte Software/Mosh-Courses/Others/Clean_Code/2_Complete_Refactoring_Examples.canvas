@@ -1,0 +1,8 @@
+{
+	"nodes":[
+		{"id":"406c14372dae1161","type":"text","text":"https://members.codewithmosh.com/courses/clean-code-1/lectures/3511230","x":88,"y":-233,"width":292,"height":102,"color":"6"},
+		{"id":"1d1a8611f136f5e7","type":"text","text":"# WebForms Refactoring (34:30)\n #CSharp \nAlles was wir davor gelernt haben, wenden wir jetzt an.\nSehr empfehlenswert sehr interessant und sehr gut gelöst.","x":-379,"y":-131,"width":759,"height":365,"color":"2"},
+		{"id":"9a8267898c2d7aac","type":"file","file":"Gelernte Software/Mosh-Courses/Others/Clean_Code/Bilder/2.png","x":-379,"y":100,"width":759,"height":427}
+	],
+	"edges":[]
+}

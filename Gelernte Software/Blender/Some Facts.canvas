@@ -1,0 +1,8 @@
+{
+	"nodes":[
+		{"id":"e0f230e5237a94c0","type":"text","text":"Bilder einfach reinziehen damit Blender sie reintut","x":-193,"y":-290,"width":250,"height":60},
+		{"id":"047826ae91ff5d2f","type":"text","text":"Rumbewegen mit dem XYZ Icon oben rechts","x":-245,"y":-182,"width":250,"height":60},
+		{"id":"6755dab7a1381b47","type":"text","text":"Mehr Inhalt zum Thema?\n#Blender ","x":-820,"y":-662,"width":250,"height":60,"color":"#ff00ff"}
+	],
+	"edges":[]
+}

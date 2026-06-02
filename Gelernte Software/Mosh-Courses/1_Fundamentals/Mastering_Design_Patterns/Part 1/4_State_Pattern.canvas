@@ -1,0 +1,20 @@
+{
+	"nodes":[
+		{"id":"9fea9536dfeced49","type":"text","text":"https://members.codewithmosh.com/courses/design-patterns-part1-1/lectures/13732405","x":-379,"y":-208,"width":756,"height":51,"color":"6"},
+		{"id":"2ed4d795e394455b","type":"text","text":"# 1- The Problem (5:23)\n#Java\nBasically ist das Problem dass wir verschiedene Anwendungen haben, alles hat so ungefähr die gleiche implementation aber wir wollen uns nicht ständig wiederholen.","x":-379,"y":-157,"width":759,"height":365,"color":"2"},
+		{"id":"622c842ea21998ab","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Mastering_Design_Patterns/Part 1/Bilder/4_1.png","x":-379,"y":208,"width":759,"height":427},
+		{"id":"b47652221b610280","type":"text","text":"https://members.codewithmosh.com/courses/design-patterns-part1-1/lectures/13732407","x":480,"y":-208,"width":756,"height":51,"color":"6"},
+		{"id":"8b2fe2c83e8f34d4","type":"text","text":"# 2- Solution (3:13)\n#Java\nEinfach Polymorphism mit dem ganzen Stuff.\nParent und Child Classes.\nDas ist das State Pattern","x":480,"y":-157,"width":759,"height":365,"color":"2"},
+		{"id":"d8552aad5ad337dc","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Mastering_Design_Patterns/Part 1/Bilder/4_2.png","x":480,"y":208,"width":757,"height":427},
+		{"id":"c9db4737295d9541","type":"text","text":"https://members.codewithmosh.com/courses/design-patterns-part1-1/lectures/13732410","x":1320,"y":-208,"width":756,"height":51,"color":"6"},
+		{"id":"7c0227545fae7f0d","type":"text","text":"# 3- Implementation (6:32)\n#Java\nDa wir keinen Code haben in den Funktionen, geben wir anstatt einer Abstract Klasse ein Interface mit. \n\nBoah echt smart gemacht. Tool ist das Interface und in den Tools ist dann auch wirklich die Implementation drin. Scalable ist es auf jedenfall.","x":1320,"y":-157,"width":759,"height":365,"color":"2"},
+		{"id":"2229aaa1caca04e1","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Mastering_Design_Patterns/Part 1/Bilder/4_3.png","x":1320,"y":208,"width":759,"height":427},
+		{"id":"425480df16355e2c","type":"text","text":"https://members.codewithmosh.com/courses/design-patterns-part1-1/lectures/13732408","x":2,"y":680,"width":756,"height":51,"color":"6"},
+		{"id":"6281988f4ec8d1fe","type":"text","text":"# 4 - Abusing Patterns (1:47)\n#Java \nKonkrete Probleme haben konkrete Lösungen, deswegen stimmt es nicht, dass man diese Design Patterns einfach überall verwenden darf. \nSonst wird der Code komplexer als er sein sollte und das ist alles sehr arsch\n\nSowas machen nur coding monkey wah wah","x":2,"y":731,"width":759,"height":365,"color":"2"},
+		{"id":"60611f334311d76c","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Mastering_Design_Patterns/Part 1/Bilder/4_4.png","x":2,"y":1096,"width":756,"height":425},
+		{"id":"0dd8b44a960ac5b2","type":"text","text":"https://members.codewithmosh.com/courses/design-patterns-part1-1/lectures/13732409","x":939,"y":680,"width":756,"height":51,"color":"6"},
+		{"id":"efbf4fd585ef2bfa","type":"text","text":"# 5- Abusing the State Pattern (8:05)\n#Java \nWir sehen hier jetzt ein sehr gutes Beispiel in einer Stopwatch App, wie wir Design Patterns schlecht anwenden können.\n\nWir haben ne sehr einfache If - Else Logik wie man hier unten sieht und setzen das jetzt in ner sehr komplexen Logik über StoppedState und RunningState um. Das ist einfach sehr unnötig. In der Canvas Problematik war es so, dass wir davor das Problem hatten, dass wir dieses If Statement immer wieder gebraucht haben und bei jeder neuen Funktion hätten wir es wieder gebraucht etc. Das ist so die Logik dahinter. ","x":939,"y":731,"width":759,"height":365,"color":"2"},
+		{"id":"1bd169d45a47a291","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Mastering_Design_Patterns/Part 1/Bilder/4_5.png","x":939,"y":1096,"width":761,"height":428}
+	],
+	"edges":[]
+}

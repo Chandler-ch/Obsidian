@@ -1,0 +1,4 @@
+Dieses Projekt soll eine Anspielung auf die Serie "Sherlock Holmes" sein, in welcher der Protagonist Sherlock Holmes jegliche Fälle löst und perfekte Detektivarbeit leistet, während sein Gehilfe John Watson ihn begleitet. John hat eines Tages angefangen diesen Blog zu schreiben über Taten und Fälle, die die beiden mit der Zeit lösten und kam dadurch sogar an relativ viel Reichweite und die beiden wurden berühmt. Dieser Blog von mir soll eine Anspielung darauf sein, mit den Skizzen die ich in einem Projekt davor erstellt habe. Mit Blogtexten von den beiden. Zumindest was es im Internet zu finden gibt, denn den Blog an sich hat man kaum gesehen. Meistens wurde in Matrix Hologramm Style die Texte in die Luft geschrieben. Jedenfalls mal schauen was ich daraus machen kann.
+In den Bildern ist der Inhalt des Draw.io Schemas. Für die Titelseite und für den Inhalt.
+![Titelseite](Titelseite.png)
+![Inhaltsseite](Blog_Inhalt_Projekt.png)

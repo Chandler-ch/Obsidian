@@ -1,0 +1,184 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": true,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:\"Working/Schule/Module/Modul 106 - MariaDB\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 14701138
+      }
+    },
+    {
+      "query": "path:\"Working/Schule/Module/Modul 114 - Codierungen\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 14725458
+      }
+    },
+    {
+      "query": "path:\"Working/Schule/Module/Modul 122 - Bash\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 11657298
+      }
+    },
+    {
+      "query": "path:\"Working/Schule/Module/Modul 162 - Datenbanken\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 5431378
+      }
+    },
+    {
+      "query": "path:\"Working/Schule/Module/Modul 164 - SQL\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 5431473
+      }
+    },
+    {
+      "query": "path:\"Working/Schule/Module/Modul 165 - NoSQL\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 5419488
+      }
+    },
+    {
+      "query": "path:\"Working/Schule/Module/Modul 187 - Hardware\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 5395168
+      }
+    },
+    {
+      "query": "path:\"Working/Schule/Module/Modul 210 - Cloudanwendungen\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 11621088
+      }
+    },
+    {
+      "query": "path:\"Working/Schule/Module/Modul 231 - Markdown\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 14701233
+      }
+    },
+    {
+      "query": "path:\"Working/Schule/Module/Modul 293 - HTML\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 9904160
+      }
+    },
+    {
+      "query": "path:\"Working/Schule/Module/Modul 294 - Fronthand\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 14730639
+      }
+    },
+    {
+      "query": "path:\"Working/Schule/Module/Modul 254 - BPMN\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 8173573
+      }
+    },
+    {
+      "query": "path:\"Working/Schule/Module/Modul 117 - Netzwerkkonfiguration\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 1988382
+      }
+    },
+    {
+      "query": "path:\"Working/Schule/Module/Modul 295 - Backend\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 4022613
+      }
+    },
+    {
+      "query": "path:\"Working/Schule/Module/Modul 319 - Java\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 10148345
+      }
+    },
+    {
+      "query": "path:\"Working/Schule/Module/Modul 320 - Intermediate Java\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 3618689
+      }
+    },
+    {
+      "query": "path:\"Working/Schule/Module/Modul 322 - Figma\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 1908082
+      }
+    },
+    {
+      "query": "path:\"Working/Schule/Module/Modul 346 - AWS Cloud\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 255
+      }
+    },
+    {
+      "query": "path:\"Working/Schule/Module/Modul 347 - Container\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 6052956
+      }
+    },
+    {
+      "query": "path:\"Working/Schule/Module/Modul 426 - SCRUM\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 6052956
+      }
+    },
+    {
+      "query": "path:\"Working/Schule/Module/Modul 431 - IPERKA\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 6052956
+      }
+    },
+    {
+      "query": "path:\"obsidian/Working/Schule/Module/Modul 223 - MultiUser\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 6052956
+      }
+    },
+    {
+      "query": "path:\"obsidian/Working/Schule/Module/Modul 306 - Projektleiterin\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 6052956
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": true,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": false,
+  "centerStrength": 0.518713248970312,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 0.13873223932666123,
+  "close": true
+}

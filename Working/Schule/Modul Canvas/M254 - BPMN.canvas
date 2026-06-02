@@ -1,0 +1,17 @@
+{
+	"nodes":[
+		{"id":"0d17c6b059c1ddf5","type":"file","file":"Working/Schule/Module/Modul 254 - Geschäftsprozesse/BPMN ERKLÄRT & GATEWAYS.md","x":-400,"y":3769,"width":720,"height":4520},
+		{"id":"0d105de046a2278c","type":"file","file":"Working/Schule/Module/Modul 254 - Geschäftsprozesse/EREIGNISSE.md","x":1360,"y":3864,"width":760,"height":4241},
+		{"id":"4cf2dda09a60d6e8","type":"file","file":"Working/Schule/Module/Modul 254 - Geschäftsprozesse/AKTIVITÄTEN.md","x":400,"y":4529,"width":880,"height":2911},
+		{"id":"e540c59571b13538","type":"text","text":"# BPMN BEISPIELE\n","x":2235,"y":3864,"width":1888,"height":1762,"color":"1"},
+		{"id":"fc969cc40f530002","type":"file","file":"Working/Schule/Module/Modul 254 - Geschäftsprozesse/Examples/M254_AP22d_Fahrrad_Chandler.svg","x":2387,"y":4000,"width":1585,"height":931},
+		{"id":"154a04666cab54f2","type":"file","file":"Working/Schule/Module/Modul 254 - Geschäftsprozesse/Examples/M254_AP22d_Tankstelle_Chandler.svg","x":2313,"y":5000,"width":1734,"height":600},
+		{"id":"1629b069b2ec46a3","type":"file","file":"Working/Schule/Module/Modul 254 - BPMN/H-Documentation.pdf","x":2280,"y":5940,"width":680,"height":560},
+		{"id":"7b7bb3d1a7f7b4d2","type":"text","text":"# CAMUNDA PROJEKT\nFeat. Julie Hoffmann & Theodor Mohler","x":2313,"y":5760,"width":389,"height":100,"color":"5"},
+		{"id":"ae67ef0485867590","type":"file","file":"Working/Schule/Module/Modul 254 - Geschäftsprozesse/Camunda Project/ABSENZWESEN_CAMUNDA__1_.pdf","x":2880,"y":5680,"width":400,"height":220}
+	],
+	"edges":[
+		{"id":"1cbd3cd98e8a8a8d","fromNode":"7b7bb3d1a7f7b4d2","fromSide":"bottom","toNode":"1629b069b2ec46a3","toSide":"top"},
+		{"id":"fdb22513bf3aeca7","fromNode":"7b7bb3d1a7f7b4d2","fromSide":"right","toNode":"ae67ef0485867590","toSide":"left"}
+	]
+}

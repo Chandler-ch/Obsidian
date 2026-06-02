@@ -1,0 +1,15 @@
+{
+	"nodes":[
+		{"id":"7c2c72479f921ea2","type":"text","text":"https://members.codewithmosh.com/courses/design-patterns-part1-1/lectures/13732272","x":88,"y":-220,"width":292,"height":102,"color":"6"},
+		{"id":"6a1b587939350900","type":"text","text":"# 1- Introduction (1:40)\n Hier wird es keine Algorithmen geben, keine komplexe Logik, keine Applikation. \nDas gibt es alles im Data Structures Kurs.\n\nHier geht es darum, wie man Object Oriented anwendet, wie man die Klassen bauen soll und wie die miteinander harmonieren sollen.\n\nKlingt sehr sehr interessant!","x":-379,"y":-118,"width":759,"height":365,"color":"2"},
+		{"id":"c2c9802dfdca2314","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Mastering_Design_Patterns/Part 1/Bilder/1_1.png","x":-379,"y":247,"width":759,"height":428},
+		{"id":"7604acf7563f6572","type":"text","text":"https://members.codewithmosh.com/courses/design-patterns-part1-1/lectures/13732271","x":947,"y":-220,"width":292,"height":102,"color":"6"},
+		{"id":"72f674c113e23cd3","type":"text","text":"# 2- What are Design Patterns (2:34)\nDesign Patterns sind **Elegante Lösungen zu wiederholenden Problemen**.\n\nZb das CTRL Z \"Undo\" Feature. Es gibt verschiedene Implementationen von dem. Hier unten wird das Memento Pattern angewendet.\n\nEs gibt verschiedene Richtlinien quasi wie man etwas machen kann und in diesem Kurs schauen wir uns 23 an. Die sind in den 1990s geschrieben worden. In diesem kommen die 3 Hauptthemen \"Creational\", \"Structural\" und \"Behavioural\" vor.\n\n- Creational sagt alles über verschiedene Objekte aus, wie man die erstellt.\n- Structural sagt alles über die Beziehungen der Objekte aus\n- Behavioural sagt alles über die Interaktionen oder die Kommunikation zwischen diesen Objekten aus.","x":480,"y":-118,"width":759,"height":365,"color":"2"},
+		{"id":"0b721e6dc3ae6568","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Mastering_Design_Patterns/Part 1/Bilder/1_2.png","x":480,"y":247,"width":758,"height":428},
+		{"id":"4dfb67488590eea6","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Mastering_Design_Patterns/Part 1/Bilder/1_2_1.png","x":480,"y":675,"width":758,"height":426},
+		{"id":"77abb250083cdcc5","type":"text","text":"https://members.codewithmosh.com/courses/design-patterns-part1-1/lectures/13732273","x":1787,"y":-220,"width":292,"height":102,"color":"6"},
+		{"id":"8bb3a7ce3387e2b3","type":"text","text":"# 3- How to Take This Course (1:34)\nEs wird nicht alles nach dem ABC her geteached sondern so wie er es denkt damit wir einen möglichst flüssigen Aufbau haben damit wir es verstehen. Fokus: OOP\n\nDas ganze wird in Java gemacht. Die nächste Sektion ist echt komplett einfach nur Wiederholung vom Kurs davor. Silly","x":1320,"y":-118,"width":759,"height":365,"color":"2"},
+		{"id":"983e967aaf9947b4","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Mastering_Design_Patterns/Part 1/Bilder/1_3.png","x":1320,"y":247,"width":761,"height":428}
+	],
+	"edges":[]
+}

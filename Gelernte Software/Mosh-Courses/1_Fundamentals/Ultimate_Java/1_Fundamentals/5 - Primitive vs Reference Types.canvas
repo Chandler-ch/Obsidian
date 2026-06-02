@@ -1,0 +1,18 @@
+{
+	"nodes":[
+		{"id":"4e222381db577a49","type":"text","text":"Wenn ich eine Variable deklariere wie ****x = 1*** und dann eine zweite Variable darauf schauen lasse: ***y = x*** und dann die erste Variable wieder ändere, ***x = 2*** dann wird die zweite Variable trotzdem immer noch ***1*** ausgeben.\n","x":-323,"y":-304,"width":463,"height":144},
+		{"id":"3f502358151f0e6b","type":"text","text":"Wenn ich im Gegensatz dazu einen Reference Typ verwende, wird die Variable nicht mit den Werten versehen, sondern mit der Koordinate, wo der Ausgangswert liegt. Das hat zur Folge, dass wenn wir die gleichen Tests mit dem Ändern wie rechts machen, dass sich tatsächlich point2 ebenfalls ändern wird, obwohl point1 erst nach point2 verändert wurde.","x":-747,"y":-92,"width":424,"height":232},
+		{"id":"e41b155a4fa9b2a5","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Ultimate_Java/1_Fundamentals/Bilder/Pasted image 20240909120236.png","x":-580,"y":260,"width":400,"height":225},
+		{"id":"885b838496319e39","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Ultimate_Java/1_Fundamentals/Bilder/Pasted image 20240909120313.png","x":-1060,"y":260,"width":430,"height":225},
+		{"id":"49b52a0d6a725ba6","type":"text","text":"Wo schauen die Variablen hin?","x":-830,"y":-364,"width":250,"height":60,"color":"1"},
+		{"id":"f501b4f2ae3d32da","type":"text","text":"Mehr Inhalt zum Thema?\n#Mosh #Java","x":-1227,"y":-279,"width":250,"height":60,"color":"#ff00ff"},
+		{"id":"883a793afe92385f","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Ultimate_Java/1_Fundamentals/Bilder/1.png","x":-300,"y":-100,"width":399,"height":199}
+	],
+	"edges":[
+		{"id":"ad219005701ff9fd","fromNode":"4e222381db577a49","fromSide":"bottom","toNode":"883a793afe92385f","toSide":"top"},
+		{"id":"807211e44c6b5caf","fromNode":"3f502358151f0e6b","fromSide":"bottom","toNode":"e41b155a4fa9b2a5","toSide":"top"},
+		{"id":"3b78a774a48e7ae3","fromNode":"3f502358151f0e6b","fromSide":"bottom","toNode":"885b838496319e39","toSide":"top"},
+		{"id":"bc4090fbd9147649","fromNode":"49b52a0d6a725ba6","fromSide":"bottom","toNode":"3f502358151f0e6b","toSide":"top"},
+		{"id":"8461864b33ec83d5","fromNode":"49b52a0d6a725ba6","fromSide":"right","toNode":"4e222381db577a49","toSide":"left"}
+	]
+}

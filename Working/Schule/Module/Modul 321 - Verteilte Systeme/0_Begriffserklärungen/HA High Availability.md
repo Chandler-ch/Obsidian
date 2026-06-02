@@ -1,0 +1,7 @@
+#AWS #Cloud #Container 
+
+High Availability wird dadurch geschaffen, dass der Server 24/7 verfügbar ist. Gute Availability Services schaffen es 99,997% vom Jahr online zu sein. Die paar Stunden kommen durch ungewisse Zusammenfälle zustande. Um diese Quote aufrecht zu erhalten, gibt es verschiedenste Warnungssoftware die sehen kann, wenn ein Ausfall droht und die Aufgabe hat, diesen Ausfall zu verhindern, durch migrieren in eine andere Zone oder eine andere Instanz. Automatische Fehlererkennung spielt auch eine Rolle, wo ein Fehler automatisch erkannt wird und im best Case durch vorprogrammierte Cases auch direkt behoben werden kann.
+## Erdbeben??
+Bei einem Erdbeben werden die Daten so schnell wie möglich komplett auf einen anderen Server migriert, um die verlorenen Server zurückzulassen. Dabei sollten so wenig Daten wie möglich verloren werden.
+## Stromausfall??
+Bei einem Stromausfall würde ich schätzen, hat der Server keine Zeit mehr zu erkennen, dass plötzlich keine Energie mehr da ist. Deswegen existieren andere Server, die dies erkennen und mit der Situation umgehen können. Dadurch dass ein erheblicher Teil der Server fehlt, müssen diese Server so schnell wie möglich wieder aktiviert werden, da sonst viel Leistung "verloren" geht. Zumindest während dem Stromausfall. Mit Backups kann man aber eine temporäre Lösung schaffen, die für den Moment die ganzen Server übernehmen, bis die Hauptserver wieder einsatzbereit sind.

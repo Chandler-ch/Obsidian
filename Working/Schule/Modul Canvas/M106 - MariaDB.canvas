@@ -1,0 +1,23 @@
+{
+	"nodes":[
+		{"id":"0f71e029cfa5c8f1","type":"text","text":"# Theorie","x":-620,"y":-380,"width":1540,"height":1380,"color":"6"},
+		{"id":"cbe2404155d7d0f9","type":"text","text":"# 03 Sprache\n","x":-580,"y":160,"width":920,"height":800,"color":"3"},
+		{"id":"f542532c518909b6","type":"file","file":"Working/Schule/Module/Modul 106 - MariaDB/Theorie/03 Sprache/SQL Befehle.md","x":-540,"y":280,"width":400,"height":400,"color":"3"},
+		{"id":"0df445c02bce8254","type":"file","file":"Working/Schule/Module/Modul 106 - MariaDB/Theorie/03 Sprache/MariaDB Commands.md","x":-100,"y":280,"width":400,"height":400,"color":"3"},
+		{"id":"267c120197571cc8","type":"text","text":"# 04 DML & DDL","x":380,"y":-320,"width":500,"height":480,"color":"4"},
+		{"id":"ea6d09398a81a548","type":"file","file":"Working/Schule/Module/Modul 106 - MariaDB/Theorie/04 DDL & DML Managen/04 DDL & DML Managen.canvas","x":430,"y":-180,"width":400,"height":280},
+		{"id":"5c14f8ceae39ec21","type":"text","text":"# KONTROLLFRAGEN","x":-2240,"y":-440,"width":1600,"height":1525,"color":"1"},
+		{"id":"ac32703353126581","type":"file","file":"Working/Schule/Module/Modul 106 - MariaDB/Aufgaben/Kontrollfragen/Repetitionsfragen.md","x":-2160,"y":-280,"width":400,"height":400,"color":"5"},
+		{"id":"f51dd3372666411c","type":"file","file":"Working/Schule/Module/Modul 106 - MariaDB/Aufgaben/Kontrollfragen/Block 1 - MariaDB Steuerung.md","x":-1680,"y":-280,"width":400,"height":400,"color":"5"},
+		{"id":"26f68949f24db9e3","type":"file","file":"Working/Schule/Module/Modul 106 - MariaDB/Aufgaben/Kontrollfragen/Block 2 - Datenbank erstellen.md","x":-1200,"y":-280,"width":400,"height":400,"color":"5"},
+		{"id":"3838257bfc041678","type":"file","file":"Working/Schule/Module/Modul 106 - MariaDB/Aufgaben/Kontrollfragen/Block 3 - Daten Managen.md","x":-2160,"y":200,"width":400,"height":400,"color":"5"},
+		{"id":"f78c11299bb8abd7","type":"file","file":"Working/Schule/Module/Modul 106 - MariaDB/Aufgaben/Kontrollfragen/Block 4 - Daten Abfragen.md","x":-1680,"y":200,"width":400,"height":400,"color":"5"},
+		{"id":"9c993b494e9a1435","type":"file","file":"Working/Schule/Module/Modul 106 - MariaDB/Aufgaben/Kontrollfragen/Block 5 - Datenbanken untersuchen.md","x":-1200,"y":200,"width":400,"height":400,"color":"5"},
+		{"id":"258dcea3cdedeb9f","type":"file","file":"Working/Schule/Module/Modul 106 - MariaDB/Aufgaben/Kontrollfragen/Block 6 - Import und Export.md","x":-1920,"y":660,"width":400,"height":400,"color":"5"},
+		{"id":"c1b616e10f789374","type":"file","file":"Working/Schule/Module/Modul 106 - MariaDB/Aufgaben/Kontrollfragen/Block 7 - Funktionen.md","x":-1400,"y":660,"width":400,"height":400,"color":"5"},
+		{"id":"b9fbc5a7bb4b73bd","type":"file","file":"Working/Schule/Module/Modul 106 - MariaDB/Theorie/01 Installation/01 MariaDB Installieren.md","x":-580,"y":-260,"width":400,"height":400,"color":"6"},
+		{"id":"de301e574b21f2dc","type":"file","file":"Working/Schule/Module/Modul 106 - MariaDB/Theorie/02 Datenbankmodelle/02 Datenbankmodelle.canvas","x":-140,"y":-300,"width":480,"height":440,"color":"1"},
+		{"id":"f75711bcde223027","type":"file","file":"Working/Schule/Module/Modul 106 - MariaDB/Aufgaben/SQL FILES/SQL Files.canvas","x":-1480,"y":1200,"width":1460,"height":1040,"color":"3"}
+	],
+	"edges":[]
+}

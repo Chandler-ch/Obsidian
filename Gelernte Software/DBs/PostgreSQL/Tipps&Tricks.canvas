@@ -1,0 +1,7 @@
+{
+	"nodes":[
+		{"id":"46a1b86887d4f5dd","type":"file","file":"Gelernte Software/DBs/PostgreSQL/Tipps&Tricks/TableReferenz.md","x":-760,"y":-480,"width":400,"height":400},
+		{"id":"283d28c31ebb2b27","type":"file","file":"Gelernte Software/DBs/PostgreSQL/Tipps&Tricks/FastViewEdit.md","x":-180,"y":-160,"width":460,"height":400}
+	],
+	"edges":[]
+}

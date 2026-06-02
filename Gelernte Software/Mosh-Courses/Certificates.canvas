@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"600bdaa16bb2f7ae","type":"group","x":-260,"y":-280,"width":1320,"height":420,"color":"6","label":"Ultimate Java Course"},
+		{"id":"7c7ba06a2f397f9d","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Ultimate_Java/1_Fundamentals/Ultimate_Java_Part_1-Fundamentals.png","x":-240,"y":-220,"width":400,"height":314},
+		{"id":"c491dd57dd995374","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Ultimate_Java/2_Object-oriented_Programming/Bilder/Ultimate_Java_Part_2_OOP.png","x":200,"y":-218,"width":400,"height":312},
+		{"id":"07fe82ae8a27fa0a","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Ultimate_Java/3_Advanced_Topics/Bilder/Ultimate_Java_Part_3_Advanced_Topics.png","x":640,"y":-218,"width":400,"height":315},
+		{"id":"92df928648877c3f","type":"file","file":"Gelernte Software/Mosh-Courses/Others/Clean_Code/Bilder/Clean_Coding_Certificate.png","x":1120,"y":600,"width":398,"height":312},
+		{"id":"544ccda25286e340","type":"file","file":"Gelernte Software/Mosh-Courses/4_Mobile_Development/1_Ultimate_JavaScript/Bilder/Ultimate_JavaScript_Part_1.png","x":1560,"y":960,"width":400,"height":313},
+		{"id":"7df9bce3108bb9a2","type":"file","file":"Gelernte Software/Mosh-Courses/4_Mobile_Development/2_Ultimate_React_Native/Bilder 1/React_Native_Part_1.png","x":1560,"y":1360,"width":400,"height":314},
+		{"id":"96f2ceb2f266f08e","type":"file","file":"Gelernte Software/Mosh-Courses/1_Fundamentals/Data_Structures_&_Algorithms/Part 1/Bilder/Ultimate_Data_Structures_Part1.png","x":-240,"y":240,"width":400,"height":314}
+	],
+	"edges":[]
+}

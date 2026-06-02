@@ -1,0 +1,8 @@
+{
+	"nodes":[
+		{"id":"74d25808cd63bf80","type":"file","file":"Working/Schule/Module/Modul 162 - Datenbanken/Struktur/Bilder/GetImage (1).jpeg","x":-440,"y":-240,"width":1338,"height":440},
+		{"id":"18ff251be4932384","type":"text","text":"Basically das ist die Struktur eines Datawarehouses","x":469,"y":200,"width":429,"height":50,"color":"6"},
+		{"id":"d94616427fa163dc","type":"text","text":"## Erklärung\nEs geht um eine aktive Datenbank eines Warenhauses. Es wird herausgelesen, wie die Verkaufszahlen sind, die Bestände und generelle Werte der 3 Einkaufszentren, die zu unserer Kette gehören.\nDie Werte dieser 3 Stationen gehen zusammen in ein .csv File, jeden Tag. Danach wird ein SQL Event ausgelöst und die Daten werden in die Tabellen geschrieben. Um diese Daten zu sehen müssen wir nun eine SELECT Abfrage schicken, um dazu eine View zu erstellen und die Daten wie in einem \"DataCube\" zu sehen.\nAm Ende geht das ganze dann noch into Excel.","x":-440,"y":225,"width":840,"height":235,"color":"5"}
+	],
+	"edges":[]
+}
