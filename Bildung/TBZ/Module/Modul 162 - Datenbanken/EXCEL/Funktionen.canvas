@@ -1,0 +1,12 @@
+{
+	"nodes":[
+		{"id":"e3b7d5d3013661aa","type":"text","text":"Daten -> sortieren","x":-680,"y":-440,"width":250,"height":60,"color":"1"},
+		{"id":"eacf4213a7072cd3","type":"file","file":"Bildung/TBZ/Module/Modul 162 - Datenbanken/EXCEL/Bilder/GetImage (21).png","x":-430,"y":-220,"width":400,"height":124},
+		{"id":"66995c124ffa1861","type":"text","text":"ZähleWenn - zählt die Zahl nur wen eine Bedingung erfüllt wurde.","x":-339,"y":-96,"width":309,"height":69,"color":"2"},
+		{"id":"74f47d01e469019a","type":"file","file":"Bildung/TBZ/Module/Modul 162 - Datenbanken/EXCEL/Bilder/GetImage (22).png","x":120,"y":-469,"width":176,"height":816},
+		{"id":"1404c9a92669564c","type":"text","text":"Modalwert - Berechnet die am meisten angegebene **Zahl**","x":296,"y":-380,"width":250,"height":60},
+		{"id":"5452845f3215989d","type":"file","file":"Bildung/TBZ/Module/Modul 162 - Datenbanken/EXCEL/Bilder/GetImage (23).png","x":-601,"y":120,"width":441,"height":515},
+		{"id":"e42c8a3c441ec1dd","type":"text","text":"Häufigkeit = Absolute Häufigkeit. (Daten die man hat; Klassen auf die geordnet werden soll). Auch nur **Zahlen**","x":-417,"y":635,"width":257,"height":109,"color":"3"}
+	],
+	"edges":[]
+}

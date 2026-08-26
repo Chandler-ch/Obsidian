@@ -1,0 +1,33 @@
+{
+	"nodes":[
+		{"id":"57ddc4bda26350c5","type":"text","text":"# Aufgaben","x":-840,"y":-880,"width":560,"height":5640,"color":"1"},
+		{"id":"5e7b573075eebc8a","type":"text","text":"# Summaries","x":-160,"y":-880,"width":600,"height":5640,"color":"4"},
+		{"id":"7e6e139f6f687db4","type":"file","file":"Bildung/TBZ/Module/Modul 295 - Backend/Aufgaben/2.1 Callbacks.js.md","x":-800,"y":-770,"width":480,"height":280},
+		{"id":"2ad00cae051b9110","type":"file","file":"Bildung/TBZ/Module/Modul 295 - Backend/Aufgaben/2.2 Promises.js.md","x":-800,"y":-440,"width":480,"height":360},
+		{"id":"7dc1078bc6d8fe7f","type":"file","file":"Bildung/TBZ/Module/Modul 295 - Backend/Summaries/2.1 Callbacks.md","x":-120,"y":-770,"width":520,"height":260},
+		{"id":"0e24698e62dfa62e","type":"file","file":"Bildung/TBZ/Module/Modul 295 - Backend/Summaries/2.2 Promises.md","x":-120,"y":-460,"width":520,"height":400},
+		{"id":"cc575eb1aef97c29","type":"file","file":"Bildung/TBZ/Module/Modul 295 - Backend/Aufgaben/2.3 Async & Await.js.md","x":-800,"y":-20,"width":480,"height":400},
+		{"id":"67d601525926c87d","type":"file","file":"Bildung/TBZ/Module/Modul 295 - Backend/Summaries/2.3 Async & Await.md","x":-120,"y":-20,"width":520,"height":400},
+		{"id":"97d150231e21b97d","type":"file","file":"Bildung/TBZ/Module/Modul 295 - Backend/Aufgaben/3.1 Hello World.js.md","x":-800,"y":440,"width":480,"height":400},
+		{"id":"2a3e720ac66858b9","type":"file","file":"Bildung/TBZ/Module/Modul 295 - Backend/Summaries/3.1 Hello World.md","x":-120,"y":440,"width":520,"height":400},
+		{"id":"da05c16932a8e16d","type":"file","file":"Bildung/TBZ/Module/Modul 295 - Backend/Aufgaben/3.2 Wetterdaten.js.md","x":-800,"y":900,"width":480,"height":400},
+		{"id":"5ad86ca0a5b5a627","type":"file","file":"Bildung/TBZ/Module/Modul 295 - Backend/Summaries/3.2 Wetterdaten.md","x":-120,"y":900,"width":520,"height":400},
+		{"id":"d62d8f63484673b8","type":"file","file":"Bildung/TBZ/Module/Modul 295 - Backend/Aufgaben/3.3 express.js.md","x":-800,"y":1360,"width":480,"height":400},
+		{"id":"896ed3bc0971323c","type":"file","file":"Bildung/TBZ/Module/Modul 295 - Backend/Summaries/3.3 express.md","x":-120,"y":1360,"width":520,"height":400},
+		{"id":"42da83535f555cdf","type":"file","file":"Bildung/TBZ/Module/Modul 295 - Backend/Summaries/4.2 postman.md","x":-120,"y":1820,"width":520,"height":400},
+		{"id":"ace7de7e5b7cadde","type":"file","file":"Bildung/TBZ/Module/Modul 295 - Backend/Aufgaben/4.2 postman.js.md","x":-800,"y":1820,"width":480,"height":400},
+		{"id":"06c408f2e58d085e","type":"file","file":"Bildung/TBZ/Module/Modul 295 - Backend/Aufgaben/5.1 Bibliotheque.js.md","x":-800,"y":2300,"width":480,"height":400},
+		{"id":"0f69970604bd4130","type":"file","file":"Bildung/TBZ/Module/Modul 295 - Backend/Aufgaben/5.2 Bibliotheque II.js.md","x":-800,"y":2780,"width":480,"height":400},
+		{"id":"86b102abd4087932","type":"file","file":"Bildung/TBZ/Module/Modul 295 - Backend/Summaries/6.1 APIs.md.md","x":-120,"y":2300,"width":520,"height":880},
+		{"id":"d8347cbc782b7054","type":"file","file":"Bildung/TBZ/Module/Modul 295 - Backend/Aufgaben/6.2 swagger.js.md","x":-800,"y":3260,"width":480,"height":400},
+		{"id":"8e43a46bc22d187b","type":"file","file":"Bildung/TBZ/Module/Modul 295 - Backend/Summaries/6.2 Swagger.md","x":-120,"y":3260,"width":520,"height":400},
+		{"id":"7f950e0798f2cec2","type":"file","file":"Bildung/TBZ/Module/Modul 295 - Backend/Aufgaben/7.1 Authentification.js.md","x":-800,"y":3740,"width":480,"height":400},
+		{"id":"ea65b796aedc4cb8","type":"file","file":"Bildung/TBZ/Module/Modul 295 - Backend/Aufgaben/7.2 Sessions.js.md","x":-800,"y":4240,"width":480,"height":460},
+		{"id":"406acecd63a869cc","type":"file","file":"Bildung/TBZ/Module/Modul 295 - Backend/Summaries/7.2 Sessions.md","x":-120,"y":4240,"width":520,"height":460},
+		{"id":"78367dd2a0d4156a","type":"file","file":"Bildung/TBZ/Module/Modul 295 - Backend/Summaries/7.1 Authentification.md","x":-120,"y":3740,"width":520,"height":400},
+		{"id":"989310ad5e605e07","type":"file","file":"Bildung/TBZ/Module/Modul 295 - Backend/Summaries/Test Abfragen.md","x":560,"y":-880,"width":680,"height":5640},
+		{"id":"5889f38d1f0fafa0","x":-1446,"y":1012,"width":446,"height":168,"color":"5","type":"text","text":"# Für ein LBB Beispiel - volle Ausstattung\nhttps://gitlab.com/RouvenChandler/modul-295-backend/-/tree/main/LBB?ref_type=heads"},
+		{"id":"3c54e15d38ec911e","x":1362,"y":3220,"width":338,"height":200,"color":"5","type":"text","text":"# LEARNYOUNODE\nEin konzipiertes Testfeld vom feinsten. Kann man reinschauen und zwar hier:\nhttps://gitlab.com/RouvenChandler/modul-295-backend/-/tree/main/tests?ref_type=heads"}
+	],
+	"edges":[]
+}

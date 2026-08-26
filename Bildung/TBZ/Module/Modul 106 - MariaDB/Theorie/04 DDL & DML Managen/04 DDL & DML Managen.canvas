@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"3e4a6a0bf912a04b","type":"text","text":"# DDL\nDas Tool für die Struktur.","x":-740,"y":-400,"width":1200,"height":1160,"color":"6"},
+		{"id":"802dc3cae7dbac2c","type":"file","file":"Bildung/TBZ/Module/Modul 106 - MariaDB/Theorie/04 DDL & DML Managen/Bilder/Neue DDL Tabelle.png","x":-700,"y":-260,"width":400,"height":376},
+		{"id":"762f5076f10ecec3","type":"file","file":"Bildung/TBZ/Module/Modul 106 - MariaDB/Theorie/04 DDL & DML Managen/Bilder/Fremdschlüssel hinzufügen.png","x":-60,"y":480,"width":400,"height":254},
+		{"id":"0c8ddde71fec0aea","type":"file","file":"Bildung/TBZ/Module/Modul 106 - MariaDB/Theorie/04 DDL & DML Managen/Bilder/Bestehendes Attribut ändern.png","x":-260,"y":-340,"width":400,"height":324},
+		{"id":"5491340da5676da4","type":"file","file":"Bildung/TBZ/Module/Modul 106 - MariaDB/Theorie/04 DDL & DML Managen/Bilder/Fremdschlüssel löschen.png","x":-140,"y":40,"width":383,"height":400},
+		{"id":"8ceb72036971a13e","type":"file","file":"Bildung/TBZ/Module/Modul 106 - MariaDB/Theorie/04 DDL & DML Managen/Bilder/Bestehendes Attribut löschen.png","x":-640,"y":200,"width":400,"height":382},
+		{"id":"8ef7aabf99731ea7","type":"text","text":"# DML\nDas Tool für die Daten.","x":885,"y":-193,"width":695,"height":493,"color":"3"},
+		{"id":"20199006af2c81c4","type":"file","file":"Bildung/TBZ/Module/Modul 106 - MariaDB/Theorie/04 DDL & DML Managen/Bilder/Datensätze einfügen.png","x":1100,"y":-72,"width":400,"height":324}
+	],
+	"edges":[]
+}

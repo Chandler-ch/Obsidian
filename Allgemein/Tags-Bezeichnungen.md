@@ -35,6 +35,7 @@ Noch nicht gemachte Files:
 #Java = Alles zum Thema Java, was ich in dieser Dokumentation angesammelt habe.
 #JavaScript = Alles zur HTML Ergänzung JavaScript.
 #JSON = Eine Sammlung basically von Dingen.
+#Kotlin = Alles zum Thema Kotlin, selbst wenn es ähnlich zu Java ist.
 #Markdown = Alles zum Thema Markdown.
 #NET = Die etwas traurige Abkürzung zu .NET.
 #PHP = Alles zum Thema PHP in dieser Dokumentation.

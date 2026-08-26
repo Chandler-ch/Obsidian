@@ -1,0 +1,15 @@
+{
+	"nodes":[
+		{"id":"800e1c64984f5448","type":"text","text":"# SCRESS\n","x":-458,"y":-270,"width":858,"height":750,"color":"1"},
+		{"id":"daa0f47115d9023c","x":-2160,"y":-795,"width":1600,"height":2115,"color":"6","type":"text","text":"# Theorie"},
+		{"id":"b399421a7bf951cc","x":-2120,"y":-670,"width":400,"height":400,"type":"file","file":"Bildung/TBZ/Module/Modul 165 - NoSQL/Theorie/Redis Database.md"},
+		{"id":"32216d7fa1f1be98","x":-1220,"y":-740,"width":620,"height":590,"type":"file","file":"Bildung/TBZ/Module/Modul 165 - NoSQL/Theorie/Infos Indexierung_V1.pdf"},
+		{"id":"da57eef8fbbbac1b","x":-1220,"y":-117,"width":620,"height":597,"type":"file","file":"Bildung/TBZ/Module/Modul 165 - NoSQL/Theorie/Leitprogramm-Indexierung-in-Datenbanken1_3.pdf"},
+		{"id":"bc76e00a1bc6e1c9","x":-2120,"y":-218,"width":760,"height":538,"type":"file","file":"Bildung/TBZ/Module/Modul 165 - NoSQL/Theorie/mariadb-platform-high-availability-guide_whitepaper_1001.pdf"},
+		{"id":"08367f951a91d424","x":-1680,"y":-670,"width":400,"height":330,"type":"file","file":"Bildung/TBZ/Module/Modul 165 - NoSQL/Theorie/Replikation_GG_V2_9 1.pdf"},
+		{"id":"879008bef04460b6","x":-2080,"y":360,"width":640,"height":560,"type":"file","file":"Bildung/TBZ/Module/Modul 165 - NoSQL/Theorie/CassandraTDG_revised3e.pdf"},
+		{"id":"33f8ba2ccc8ac978","x":-1360,"y":560,"width":760,"height":600,"type":"file","file":"Bildung/TBZ/Module/Modul 165 - NoSQL/Theorie/Understanding NoSQL Data Replication hevodata.pdf"},
+		{"id":"ee23d607e2779988","type":"file","file":"Bildung/TBZ/Module/Modul 165 - NoSQL/Die SCRESS Datenbank.pdf","x":-359,"y":-150,"width":660,"height":600}
+	],
+	"edges":[]
+}

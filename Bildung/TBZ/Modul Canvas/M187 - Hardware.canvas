@@ -1,0 +1,15 @@
+{
+	"nodes":[
+		{"id":"ade2db7fb9925e37","x":-509,"y":-301,"width":1549,"height":661,"color":"6","type":"text","text":"# Theorie"},
+		{"id":"a5d16f9635cf1230","x":-480,"y":-200,"width":640,"height":500,"type":"file","file":"Bildung/TBZ/Module/Modul 187 - Hardware/Theorie/Scam.pdf"},
+		{"id":"cb3aae7a13fd382e","x":240,"y":-200,"width":700,"height":500,"type":"file","file":"Bildung/TBZ/Module/Modul 187 - Hardware/Theorie/Malware.pdf"},
+		{"id":"88bdf265b0777308","x":1180,"y":-211,"width":1660,"height":1251,"color":"1","type":"text","text":"# Dokumentation"},
+		{"id":"9da21757869eab9a","x":1240,"y":-100,"width":770,"height":620,"type":"file","file":"Bildung/TBZ/Module/Modul 187 - Hardware/Dokumentation/Hauptdokumentation Rouven Chandler.pdf"},
+		{"id":"684a258f08c8050f","x":2080,"y":410,"width":720,"height":590,"type":"file","file":"Bildung/TBZ/Module/Modul 187 - Hardware/Dokumentation/Arbeitsjournal Rouven Chandler.pdf"},
+		{"id":"ea7ba07bde847ee3","x":480,"y":520,"width":494,"height":226,"color":"5","type":"text","text":"# In der Dokumentation steht eigentlich alles sehr gut beschrieben was es zu diesem Modul zu sagen gibt.\n#### Bin ich proud w"}
+	],
+	"edges":[
+		{"id":"700afeae65da8125","fromNode":"ea7ba07bde847ee3","fromSide":"right","toNode":"88bdf265b0777308","toSide":"left"},
+		{"id":"35afab0110897288","fromNode":"ea7ba07bde847ee3","fromSide":"top","toNode":"ade2db7fb9925e37","toSide":"bottom"}
+	]
+}

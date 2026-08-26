@@ -1,0 +1,28 @@
+{
+	"nodes":[
+		{"id":"c948818e40aab394","type":"text","text":"# Theorie","x":-1560,"y":-760,"width":940,"height":5080,"color":"1"},
+		{"id":"4c2cccd6878b499e","type":"file","file":"Bildung/TBZ/Module/Modul 117 - Netzwerkkonfiguration/Theorie/01 Arnold Jürg Webseite.md","x":-1962,"y":-640,"width":402,"height":210,"color":"1"},
+		{"id":"81370e3ddb1fcb2c","type":"file","file":"Bildung/TBZ/Module/Modul 117 - Netzwerkkonfiguration/Theorie/Teil1_Kabel (1).pdf","x":-1490,"y":-640,"width":800,"height":620},
+		{"id":"8a1cd1cd42cb4983","type":"text","text":"# Aufgabenlösungen","x":-620,"y":-760,"width":923,"height":3960,"color":"4"},
+		{"id":"5b6418fd47c8a134","type":"text","text":"# LB Spicks","x":303,"y":-760,"width":1577,"height":2240,"color":"3"},
+		{"id":"ac03c9dc0260afc0","type":"file","file":"Bildung/TBZ/Module/Modul 117 - Netzwerkkonfiguration/Antworten/1_-_Netzwerkverkabelung.pdf","x":-558,"y":-640,"width":798,"height":620},
+		{"id":"bed6dc9eacf4e63d","type":"file","file":"Bildung/TBZ/Module/Modul 117 - Netzwerkkonfiguration/LB Spicks/LB1_Unterlagen (1).pdf","x":360,"y":-640,"width":1480,"height":620},
+		{"id":"e6f7d843a0a3a971","type":"file","file":"Bildung/TBZ/Module/Modul 117 - Netzwerkkonfiguration/Antworten/2_ISP-Auftrag.pdf","x":-558,"y":80,"width":798,"height":600},
+		{"id":"ded96f5ce4c8bb74","type":"file","file":"Bildung/TBZ/Module/Modul 117 - Netzwerkkonfiguration/Theorie/Teil2_ISP_WLAN_Fibre.pdf","x":-1490,"y":80,"width":800,"height":600},
+		{"id":"aa8763ced114dfea","type":"file","file":"Bildung/TBZ/Module/Modul 117 - Netzwerkkonfiguration/LB Spicks/LB2_Zusammenfassung_Lernziele.pdf","x":360,"y":80,"width":1480,"height":600},
+		{"id":"55f05a38f39df7be","type":"file","file":"Bildung/TBZ/Module/Modul 117 - Netzwerkkonfiguration/Antworten/Teil3_IP.pdf","x":-558,"y":800,"width":798,"height":580},
+		{"id":"2c057d2f4b981aa8","type":"file","file":"Bildung/TBZ/Module/Modul 117 - Netzwerkkonfiguration/Theorie/3_Adressen_Summary.md","x":-1490,"y":800,"width":800,"height":580},
+		{"id":"325c55425a5a5943","type":"file","file":"Bildung/TBZ/Module/Modul 117 - Netzwerkkonfiguration/Theorie/3_Adressen_Summary_2.md","x":-1490,"y":1520,"width":800,"height":400},
+		{"id":"0fb532e23f57959d","type":"file","file":"Bildung/TBZ/Module/Modul 117 - Netzwerkkonfiguration/Antworten/Teil3_IP_MLSG.pdf","x":-559,"y":1520,"width":799,"height":400},
+		{"id":"c2ea9878bc3b2e5c","type":"file","file":"Bildung/TBZ/Module/Modul 117 - Netzwerkkonfiguration/LB Spicks/LB3_Zusammenfassung.pdf","x":360,"y":800,"width":1480,"height":580},
+		{"id":"64803d90e0344711","type":"file","file":"Bildung/TBZ/Module/Modul 117 - Netzwerkkonfiguration/Theorie/Teil4_TCPIP.pdf","x":-1490,"y":2060,"width":800,"height":580},
+		{"id":"f0e8ad3a427ddc53","type":"text","text":"","x":303,"y":1480,"width":1017,"height":1720,"color":"4"},
+		{"id":"5c027749a580e9a2","type":"file","file":"Bildung/TBZ/Module/Modul 117 - Netzwerkkonfiguration/Antworten/4_Cisco_Aufgaben.pdf","x":-558,"y":2060,"width":1798,"height":1100},
+		{"id":"ef092064bcea2f58","type":"file","file":"Bildung/TBZ/Module/Modul 117 - Netzwerkkonfiguration/Theorie/4_Adressen_Summary.md","x":-1490,"y":2800,"width":800,"height":360},
+		{"id":"d2dfc860be374326","type":"file","file":"Bildung/TBZ/Module/Modul 117 - Netzwerkkonfiguration/Theorie/5_OSI_LayerDemoPrintout.pdf","x":-1420,"y":3230,"width":625,"height":340},
+		{"id":"1feba4419e198ced","x":-620,"y":3200,"width":923,"height":720,"color":"1","type":"text","text":""},
+		{"id":"d6091e4f24b59812","x":-558,"y":3270,"width":800,"height":600,"type":"file","file":"Bildung/TBZ/Module/Modul 117 - Netzwerkkonfiguration/Theorie/Teil6_Benutzer_Berechtigungen.pdf"},
+		{"id":"faebd67b3d913cc4","x":-1490,"y":3670,"width":800,"height":610,"type":"file","file":"Bildung/TBZ/Module/Modul 117 - Netzwerkkonfiguration/Theorie/Teil7_WINinstall.pdf"}
+	],
+	"edges":[]
+}

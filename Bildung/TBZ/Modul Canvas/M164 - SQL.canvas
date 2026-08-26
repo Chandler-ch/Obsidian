@@ -1,0 +1,21 @@
+{
+	"nodes":[
+		{"id":"80d904867e0110b2","type":"text","text":"# Theorie","x":-500,"y":-600,"width":3620,"height":2920,"color":"6"},
+		{"id":"dceaa6831f7ea5d7","type":"text","text":"# LB2 DATAWAREHOUSE","x":-2240,"y":-160,"width":1623,"height":3200,"color":"1"},
+		{"id":"bab8a692f087ed3b","type":"file","file":"Bildung/TBZ/Module/Modul 164 - SQL/LB2 - Datawarehouse/Aufgaben DataWarehousing.pdf","x":-2880,"y":-51,"width":640,"height":560,"color":"1"},
+		{"id":"3a7a8b636e4dd6be","type":"file","file":"Bildung/TBZ/Module/Modul 164 - SQL/LB2 - Datawarehouse/LB2 DATAWAREHOUSE.pdf","x":-2240,"y":-51,"width":1600,"height":1131},
+		{"id":"3e9271ea92f4841d","x":-1400,"y":1130,"width":760,"height":710,"type":"file","file":"Bildung/TBZ/Module/Modul 164 - SQL/LB2 - Datawarehouse/Unterlagen/DDL - Struktur.md"},
+		{"id":"161537ec19b17437","x":-2220,"y":1130,"width":820,"height":710,"type":"file","file":"Bildung/TBZ/Module/Modul 164 - SQL/LB2 - Datawarehouse/Unterlagen/DML - Daten.md"},
+		{"id":"68c72bf703549213","x":-2880,"y":520,"width":640,"height":2520,"type":"file","file":"Bildung/TBZ/Module/Modul 164 - SQL/LB2 - Datawarehouse/Unterlagen/Rohdaten.csv.md"},
+		{"id":"9189b76192af1794","x":-2220,"y":1880,"width":460,"height":1160,"type":"file","file":"Bildung/TBZ/Module/Modul 164 - SQL/LB2 - Datawarehouse/Unterlagen/Datacube.csv.md"},
+		{"id":"228900617f9b5cd5","x":-1720,"y":1880,"width":1080,"height":720,"type":"file","file":"Bildung/TBZ/Module/Modul 164 - SQL/LB2 - Datawarehouse/Unterlagen/Ausführcode.md"},
+		{"id":"2a52f6cdee4e6734","x":-1720,"y":2680,"width":1080,"height":320,"type":"file","file":"Bildung/TBZ/Module/Modul 164 - SQL/LB2 - Datawarehouse/Unterlagen/LB2.bat.md"},
+		{"id":"93403ef0d1f682a9","type":"file","file":"Bildung/TBZ/Module/Modul 164 - SQL/Theorie/Rekursive Datenbeziehung.md","x":1400,"y":-555,"width":800,"height":1355},
+		{"id":"43442b63abfee876","type":"text","text":"Generelles PDF & Anleitung zu allem.\nVon Gerd Gesell","x":2830,"y":678,"width":250,"height":99},
+		{"id":"d2ab1a60d0a3fd05","type":"file","file":"Bildung/TBZ/Module/Modul 164 - SQL/Theorie/Events.md","x":1400,"y":860,"width":1680,"height":1400},
+		{"id":"d6e26dc11812d5bf","type":"file","file":"Bildung/TBZ/Module/Modul 164 - SQL/Theorie/Index.md","x":-460,"y":-430,"width":860,"height":2460},
+		{"id":"e055fd68d51f18ee","type":"file","file":"Bildung/TBZ/Module/Modul 164 - SQL/Theorie/Datenbank Trigger.md","x":420,"y":-500,"width":950,"height":2640},
+		{"id":"8ec017c7c357cba8","type":"file","file":"Bildung/TBZ/Module/Modul 164 - SQL/Theorie/DB_164_Skript_V1.pdf","x":2280,"y":-482,"width":800,"height":1160}
+	],
+	"edges":[]
+}

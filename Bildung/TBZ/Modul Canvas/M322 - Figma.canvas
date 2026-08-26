@@ -1,0 +1,8 @@
+{
+	"nodes":[
+		{"id":"a7d165adc308d695","type":"text","text":"# PDF UI\n","x":-221,"y":-140,"width":481,"height":720,"color":"6"},
+		{"id":"738413719a1fffe7","type":"file","file":"Bildung/TBZ/Module/Modul 322 - Userinterface/Dos-and-Don'ts-For-UI-Design.pdf","x":-180,"y":-36,"width":400,"height":596},
+		{"id":"b8fc294c02b1bfa1","x":-740,"y":71,"width":250,"height":449,"type":"text","text":"### Broom App:\nhttps://www.figma.com/proto/EDTPMXMXff26IbRueV3UEL/Broom-0.2?type=design&node-id=11-95&t=A0D0RfWKhIW21F6O-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=10%3A3&classId=a64096f9-5ef1-4fe1-9ce7-1b2b561222a7&assignmentId=4ac6a4a4-efca-4856-a587-a8280585923c&submissionId=61aa155e-8856-1bf4-0889-ce90c40a5a97\n(Wenn nicht da kein Verlust)"}
+	],
+	"edges":[]
+}

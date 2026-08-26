@@ -1,0 +1,33 @@
+{
+	"nodes":[
+		{"id":"74879fe29f0275e1","type":"group","x":-1920,"y":-460,"width":3700,"height":2420,"color":"1","label":"1_Begriffserklärungen"},
+		{"id":"bd48aba6c9984bfe","type":"group","x":1920,"y":1140,"width":1579,"height":840,"color":"3","label":"Vagrant"},
+		{"id":"6ac3b169a485480a","type":"group","x":1920,"y":-440,"width":1559,"height":760,"label":"2_LernMAAS Login"},
+		{"id":"521a729917eca99e","type":"group","x":1920,"y":420,"width":1559,"height":640,"color":"2","label":"3_Monolith"},
+		{"id":"4083927ebc686ba7","type":"file","file":"Bildung/TBZ/Module/Modul 321 - Verteilte Systeme/Theorie/Begriffserklärungen/Cluster-Dateisysteme.md","x":-1200,"y":-400,"width":720,"height":400},
+		{"id":"52785cfaf083768f","type":"file","file":"Bildung/TBZ/Module/Modul 321 - Verteilte Systeme/Theorie/01_Aufbau_Verteilter_Strukturen/Verteilte Systeme Basics.md","x":-1200,"y":40,"width":720,"height":340},
+		{"id":"f7cd4cec58428a64","type":"file","file":"Bildung/TBZ/Module/Modul 321 - Verteilte Systeme/Theorie/Begriffserklärungen/Loadbalancer.md","x":-1850,"y":590,"width":700,"height":600},
+		{"id":"5417562522f60cc6","type":"file","file":"Bildung/TBZ/Module/Modul 321 - Verteilte Systeme/Praxis/2_Login & Nützliches/LernMAAS login.md","x":1940,"y":-420,"width":640,"height":720},
+		{"id":"c3a4e4280b44ce8e","type":"file","file":"Bildung/TBZ/Module/Modul 321 - Verteilte Systeme/Theorie/Begriffserklärungen/Horizontale und vertikale Skalierung.md","x":-1850,"y":1265,"width":480,"height":510},
+		{"id":"d8258a3fa02fbc72","type":"file","file":"Bildung/TBZ/Module/Modul 321 - Verteilte Systeme/Theorie/Begriffserklärungen/Publisher&Subscriber-Pattern.md","x":-680,"y":640,"width":480,"height":400},
+		{"id":"5447aa9f8b886d47","type":"file","file":"Bildung/TBZ/Module/Modul 321 - Verteilte Systeme/Theorie/Begriffserklärungen/HA High Availability.md","x":-1280,"y":1265,"width":500,"height":510},
+		{"id":"be01dcf916abdde3","type":"file","file":"Bildung/TBZ/Module/Modul 321 - Verteilte Systeme/Theorie/Begriffserklärungen/IAM (Identity and Access Management).md","x":1000,"y":1160,"width":660,"height":720},
+		{"id":"94595c6833a6979a","type":"file","file":"Bildung/TBZ/Module/Modul 321 - Verteilte Systeme/Theorie/Begriffserklärungen/gRPC.md","x":860,"y":240,"width":670,"height":400},
+		{"id":"5c4e268193dc64ba","type":"file","file":"Bildung/TBZ/Module/Modul 321 - Verteilte Systeme/Theorie/Begriffserklärungen/Containerisierung.md","x":-440,"y":-400,"width":480,"height":600},
+		{"id":"3418c87b770e241b","type":"file","file":"Bildung/TBZ/Module/Modul 321 - Verteilte Systeme/Theorie/Begriffserklärungen/GraphQL.md","x":1120,"y":-400,"width":640,"height":600},
+		{"id":"88a274697dc30b57","type":"file","file":"Bildung/TBZ/Module/Modul 321 - Verteilte Systeme/Theorie/Begriffserklärungen/REST.md","x":400,"y":-400,"width":700,"height":600},
+		{"id":"ceb777b20ffb6ab3","type":"file","file":"Bildung/TBZ/Module/Modul 321 - Verteilte Systeme/Theorie/Begriffserklärungen/Service discovery.md","x":159,"y":1560,"width":796,"height":320},
+		{"id":"af33ecf095d88bf7","type":"file","file":"Bildung/TBZ/Module/Modul 321 - Verteilte Systeme/Theorie/Begriffserklärungen/Messagebroker.md","x":-158,"y":640,"width":558,"height":250},
+		{"id":"2f8d446c1e7bec2e","type":"file","file":"Bildung/TBZ/Module/Modul 321 - Verteilte Systeme/Praxis/2_Login & Nützliches/Loginutensils.md","x":2700,"y":-380,"width":759,"height":480},
+		{"id":"d3d35ee0c751f64e","type":"file","file":"Bildung/TBZ/Module/Modul 321 - Verteilte Systeme/Theorie/Begriffserklärungen/Service registery.md","x":159,"y":1160,"width":791,"height":360},
+		{"id":"20eaaf960458f01f","type":"file","file":"Bildung/TBZ/Module/Modul 321 - Verteilte Systeme/Praxis/3_Monolith/Monolith Erklärung.md","x":1940,"y":440,"width":640,"height":600},
+		{"id":"85f7ee09a2110088","type":"file","file":"Bildung/TBZ/Module/Modul 321 - Verteilte Systeme/Praxis/3_Monolith/schulaufgabe.md","x":2680,"y":440,"width":779,"height":600},
+		{"id":"b570629188c53c38","type":"file","file":"Bildung/TBZ/Module/Modul 321 - Verteilte Systeme/Praxis/4_ClusterDateiSysteme/GlusterFS aufsetzen.md","x":1940,"y":1160,"width":500,"height":800},
+		{"id":"18d3c0530aa53eee","type":"file","file":"Bildung/TBZ/Module/Modul 321 - Verteilte Systeme/Praxis/4_ClusterDateiSysteme/Vagrant.md","x":2480,"y":1160,"width":480,"height":800},
+		{"id":"e2cfb5ba1f10645f","type":"file","file":"Bildung/TBZ/Module/Modul 321 - Verteilte Systeme/Praxis/4_ClusterDateiSysteme/Vagrant-File.md","x":3000,"y":1160,"width":479,"height":800},
+		{"id":"521e7eb9e3318088","type":"file","file":"Bildung/TBZ/Module/Modul 321 - Verteilte Systeme/Theorie/Begriffserklärungen/Microservices.md","x":4495,"y":664,"width":400,"height":400},
+		{"id":"6dbd92e2e72c9fea","type":"file","file":"Bildung/TBZ/Module/Modul 321 - Verteilte Systeme/vagrant/README.md","x":3600,"y":840,"width":400,"height":400},
+		{"id":"fabee57664fee68b","type":"file","file":"Bildung/TBZ/Module/Modul 321 - Verteilte Systeme/LB1/LB1 Unterlage.md","x":3800,"y":-16,"width":400,"height":400}
+	],
+	"edges":[]
+}

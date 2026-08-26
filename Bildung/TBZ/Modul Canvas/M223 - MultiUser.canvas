@@ -1,0 +1,19 @@
+{
+	"nodes":[
+		{"id":"65dbd034644a198e","type":"file","file":"Bildung/TBZ/Module/Modul 223 - MultiUser/Microsoft .NET.md","x":-440,"y":-360,"width":380,"height":180,"color":"2"},
+		{"id":"16d23a9d9f0a79e8","type":"text","text":"# Quarkus","x":-40,"y":-366,"width":920,"height":526,"color":"2"},
+		{"id":"485ba8e8f3a3c14c","type":"file","file":"Bildung/TBZ/Module/Modul 223 - MultiUser/Quarkus/Bestehendes Projekt laden.md","x":-4,"y":-270,"width":400,"height":400},
+		{"id":"b3672d3af4c704e7","type":"file","file":"Bildung/TBZ/Module/Modul 223 - MultiUser/Quarkus/Projekt starten.md","x":431,"y":-270,"width":400,"height":400},
+		{"id":"f41113d5e9cf44e1","type":"text","text":"# Java\n","x":-740,"y":186,"width":980,"height":1494,"color":"1"},
+		{"id":"8deeda043cd66bd3","type":"file","file":"Bildung/TBZ/Module/Modul 223 - MultiUser/Java/JPA.md","x":-680,"y":280,"width":400,"height":400},
+		{"id":"80a9071d667d902b","type":"file","file":"Bildung/TBZ/Module/Modul 223 - MultiUser/Java/MVC.md","x":-240,"y":280,"width":400,"height":400},
+		{"id":"4fe79d69a45ed0bd","type":"file","file":"Bildung/TBZ/Module/Modul 223 - MultiUser/Java/Testing.md","x":-680,"y":720,"width":400,"height":400},
+		{"id":"0874830e0811753d","type":"file","file":"Bildung/TBZ/Module/Modul 223 - MultiUser/Java/Versionen.md","x":-240,"y":720,"width":400,"height":400},
+		{"id":"67233c6d2db52df6","type":"text","text":"# OAuth","x":299,"y":186,"width":921,"height":567,"color":"5"},
+		{"id":"2e402ea1db25c613","type":"file","file":"Bildung/TBZ/Module/Modul 223 - MultiUser/Java/OAuth Sicherheit/JWT.md","x":360,"y":280,"width":400,"height":400},
+		{"id":"9cb3eb6be228019e","type":"file","file":"Bildung/TBZ/Module/Modul 223 - MultiUser/Java/OAuth Sicherheit/OAuth Sicherheit.md","x":780,"y":280,"width":400,"height":400},
+		{"id":"027242445c74dcb0","type":"file","file":"Bildung/TBZ/Module/Modul 223 - MultiUser/Java/Transaktionen.md","x":-680,"y":1200,"width":840,"height":400},
+		{"id":"907f524ccc1f094f","type":"file","file":"Bildung/TBZ/Module/Modul 223 - MultiUser/Dependency Injection.md","x":340,"y":840,"width":840,"height":800,"color":"4"}
+	],
+	"edges":[]
+}

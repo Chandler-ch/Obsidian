@@ -4,7 +4,8 @@
 		{"id":"14f00e1ddc91712a","type":"text","text":"# Boneheaded Exceptions\nDiese Exceptions sind dein Bad. Bugs in deinem Code. Zb durch 0 teilen, falsches Argument mitgegeben etc. \nVom Ding her sollte der Code so geschrieben sein, dass diese Exception gar nicht erst gefangen werden sollte.\n\nSollte auch nicht gecatcht werden, da der Bug behoben werden soll.","x":100,"y":-12,"width":460,"height":252},
 		{"id":"39ffd20c110ab026","type":"text","text":"# Vexing Exception\nUnfortunate design decisions.\nExceptions werden in Environments geworfen, wo es eigentlich keine geben soll. Sehr anstrengend und Zeitaufwendig, da im Code Exceptions viel länger dauern, als ein \"nein\". Zb Validation Check und anstatt einem false Boolean gibt es eine Exception zurück.","x":-498,"y":215,"width":378,"height":245},
 		{"id":"68348335c5bbbeb0","type":"text","text":"# Exogenous Exceptions\nDiese Exeptions sind extern basically. Kein Router erreichbar, File wurde während der Benutzung vom User gelöscht etc. Sind externe Dinge und dort sollte ein Try-Catch drauf sein.","x":100,"y":367,"width":333,"height":193},
-		{"id":"e2b1650b04098b65","type":"text","text":"https://ericlippert.com/2008/09/10/vexing-exceptions/","x":-111,"y":-276,"width":250,"height":60}
+		{"id":"e2b1650b04098b65","type":"text","text":"https://ericlippert.com/2008/09/10/vexing-exceptions/","x":-111,"y":-276,"width":250,"height":60},
+		{"id":"17329b0ebdd7f58a","x":-724,"y":-288,"width":324,"height":60,"type":"text","text":"# Exceptions und Errors"}
 	],
 	"edges":[]
 }

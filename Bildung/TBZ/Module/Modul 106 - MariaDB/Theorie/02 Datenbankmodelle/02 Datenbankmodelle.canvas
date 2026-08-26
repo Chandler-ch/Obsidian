@@ -1,0 +1,28 @@
+{
+	"nodes":[
+		{"id":"818b1a8f843914be","type":"text","text":"# Hierarchische Datenbank","x":-345,"y":-336,"width":405,"height":76,"color":"6"},
+		{"id":"f0854d6c540173bb","type":"file","file":"Bildung/TBZ/Module/Modul 106 - MariaDB/Theorie/02 Datenbankmodelle/Bilder/Hierarchische Datenbank.png","x":-40,"y":-180,"width":400,"height":300,"color":"6"},
+		{"id":"edfe97b857ec2383","type":"text","text":"- Ältestes Datenbankmodell\n- Beispiel: Filesystem\n- Klar von oben nach unten strukturiert\n- Übersichtlicher für manche Anwendungsfälle","x":-547,"y":-110,"width":405,"height":160,"color":"6"},
+		{"id":"1411b69f7c34cc28","type":"text","text":"## Relationale und Objektrelationale Datenbanken","x":765,"y":-315,"width":610,"height":75,"color":"5"},
+		{"id":"945f5bdcb7a50f2e","type":"text","text":"Sie arbeiten mit Tabellen, IDs und Einträgen um quasi die Tabellen so gut wie möglich zu verkabeln und so wenig Wiederholungen wie möglich zu verursachen.\n\nAlle Attribute sind voneinander abhängig, Verknüpfung zu Daten.","x":680,"y":60,"width":340,"height":220,"color":"5"},
+		{"id":"1e530ec4d8c9a5a8","type":"text","text":"Relationale Datenbanken sind die grössten und Meistbenutzten auf dem Markt. \nEinige Beispiele: \n\nMySQL, PostgreSQL, MariaDB, Oracle Database","x":1360,"y":-134,"width":410,"height":145,"color":"5"},
+		{"id":"b5c6f374161581c4","type":"text","text":"Relationale Datenbanken sind eine Sammlung von Informationen die in vorher definierten Beziehungen (Tables) organisiert sind.\nEs ist theoretisch mehr durcheinander und auf der selben Stufe im Gegensatz zur Hierarchischen Datenbank.","x":700,"y":-179,"width":370,"height":190,"color":"5"},
+		{"id":"17face48dbeafccb","type":"file","file":"Bildung/TBZ/Module/Modul 106 - MariaDB/Theorie/02 Datenbankmodelle/Bilder/Relationale Datenbank.png","x":1120,"y":60,"width":569,"height":320,"color":"5"},
+		{"id":"c89065cd082939a1","type":"text","text":"Fremdschlüssel, Primärschlüssel..\nDaten sind nicht doppelt.","x":800,"y":380,"width":304,"height":61,"color":"5"},
+		{"id":"13c6b2f65fb61802","type":"text","text":"Das objektorientierte Datenbankmodell schnürt quasi zusammengehörige Pakete: \nEin Datensatz wird mit all seinen Attributen zu einem Objekt zusammengefasst.\nSo sind alle Informationen direkt verfügbar.\n\nStatt also alles auf verschiedene Tabellen zu verteilen, sind die Daten gebündelt abrufbar.","x":-680,"y":640,"width":380,"height":220,"color":"1"},
+		{"id":"3df1134da8d4e9c6","type":"text","text":"- Daten werden in einem Objekt abgespeichert\n- Sprachen sind Objekt statt DDL also ODL etc, OQL\n- Effizienter als die anderen\n- Können komplexe Datentypen annehmen\n- Performance nimmt sehr schnell ab\n- Wenig Schnittstellen","x":540,"y":780,"width":274,"height":311,"color":"1"},
+		{"id":"95d9a7df361e4bf1","type":"file","file":"Bildung/TBZ/Module/Modul 106 - MariaDB/Theorie/02 Datenbankmodelle/Bilder/Objektorientierte Datenbank.png","x":-260,"y":640,"width":762,"height":400},
+		{"id":"11b18d23aa5f66dc","type":"text","text":"# Objektorientierte Datenbank","x":-105,"y":500,"width":452,"height":80,"color":"1"}
+	],
+	"edges":[
+		{"id":"da1b29d3d93137ed","fromNode":"edfe97b857ec2383","fromSide":"right","toNode":"f0854d6c540173bb","toSide":"left"},
+		{"id":"e16b64d477c800e7","fromNode":"818b1a8f843914be","fromSide":"bottom","toNode":"f0854d6c540173bb","toSide":"top"},
+		{"id":"f66d78fa08337188","fromNode":"818b1a8f843914be","fromSide":"bottom","toNode":"edfe97b857ec2383","toSide":"top"},
+		{"id":"921122c9348a3219","fromNode":"1411b69f7c34cc28","fromSide":"bottom","toNode":"b5c6f374161581c4","toSide":"top"},
+		{"id":"db8060c1fe63cd64","fromNode":"1411b69f7c34cc28","fromSide":"bottom","toNode":"1e530ec4d8c9a5a8","toSide":"top"},
+		{"id":"095943051eef7f7f","fromNode":"1411b69f7c34cc28","fromSide":"bottom","toNode":"945f5bdcb7a50f2e","toSide":"right"},
+		{"id":"36727d660c6a3d04","fromNode":"945f5bdcb7a50f2e","fromSide":"right","toNode":"17face48dbeafccb","toSide":"left"},
+		{"id":"44aed5a7f6464662","fromNode":"b5c6f374161581c4","fromSide":"right","toNode":"17face48dbeafccb","toSide":"top"},
+		{"id":"30e134e7a56d7bab","fromNode":"945f5bdcb7a50f2e","fromSide":"bottom","toNode":"c89065cd082939a1","toSide":"top"}
+	]
+}
